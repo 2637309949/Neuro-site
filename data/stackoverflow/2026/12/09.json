@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:41:22.842371+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Fine tuning A language model for sms spam message detection",
+      "url": "https://stackoverflow.com/questions/80021107/fine-tuning-a-language-model-for-sms-spam-message-detection",
+      "summary": "",
+      "tags": [
+        "advice"
+      ],
+      "author": "Fahad",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Vectorizing floating point reductions that filter out NaNs",
+      "url": "https://stackoverflow.com/questions/80021096/vectorizing-floating-point-reductions-that-filter-out-nans",
+      "summary": "",
+      "tags": [
+        "c++",
+        "floating-point",
+        "openmp",
+        "simd",
+        "clang++"
+      ],
+      "author": "Homer512",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "How to use tox environment templates (with factors) in a pyproject.toml?",
+      "url": "https://stackoverflow.com/questions/80021102/how-to-use-tox-environment-templates-with-factors-in-a-pyproject-toml",
+      "summary": "",
+      "tags": [
+        "python",
+        "tox",
+        "pyproject.toml"
+      ],
+      "author": "vmonteco",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Bug with FOR JSON AUTO in SQL Server",
+      "url": "https://stackoverflow.com/questions/80021081/bug-with-for-json-auto-in-sql-server",
+      "summary": "",
+      "tags": [
+        "json",
+        "sql-server",
+        "t-sql"
+      ],
+      "author": "elle0087",
+      "comments": 2,
+      "score": 1
+    },
+    {
+      "title": "Deserializing JSON starting with a named list",
+      "url": "https://stackoverflow.com/questions/80021083/deserializing-json-starting-with-a-named-list",
+      "summary": "",
+      "tags": [
+        "c#",
+        "json-deserialization"
+      ],
+      "author": "Jean-David Lanz",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Does co_await promise returning imply the co_spawn(..., use_promise) coroutine frame has been destroyed?",
+      "url": "https://stackoverflow.com/questions/80021088/does-co-await-promise-returning-imply-the-co-spawn-use-promise-coroutine-f",
+      "summary": "",
+      "tags": [
+        "c++",
+        "boost-asio",
+        "asio"
+      ],
+      "author": "kaho J",
+      "comments": 0,
+      "score": 3
+    },
+    {
+      "title": "Why does `pd.col(&quot;date&quot;).max() - pd.col(&quot;date&quot;)` return `NotImplemented` in `DataFrame.assign()`?",
+      "url": "https://stackoverflow.com/questions/80021063/why-does-pd-coldate-max-pd-coldate-return-notimplemented-in-dat",
+      "summary": "",
+      "tags": [
+        "python",
+        "pandas"
+      ],
+      "author": "Rishav Dhariwal",
+      "comments": 1,
+      "score": 4
+    },
+    {
+      "title": "if idf=log(5/5) = 0, in this case can we evaluate the score of this chunk based on its TF(t,d)",
+      "url": "https://stackoverflow.com/questions/80021069/if-idf-log5-5-0-in-this-case-can-we-evaluate-the-score-of-this-chunk-based",
+      "summary": "",
+      "tags": [
+        "rag"
+      ],
+      "author": "Anjar houssine",
+      "comments": 0,
+      "score": -10
+    },
+    {
+      "title": "difference between v-on:click (vue) and onclick native html doom?",
+      "url": "https://stackoverflow.com/questions/80021080/difference-between-v-onclick-vue-and-onclick-native-html-doom",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html",
+        "vuejs3"
+      ],
+      "author": "adil ferryat",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Fossil equivalent to git reset --hard HEAD~1",
+      "url": "https://stackoverflow.com/questions/80021073/fossil-equivalent-to-git-reset-hard-head1",
+      "summary": "",
+      "tags": [
+        "fossil"
+      ],
+      "author": "Random Citizen",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Why does a left join to customer attributes duplicate orders and inflate the total amount?",
+      "url": "https://stackoverflow.com/questions/80021075/why-does-a-left-join-to-customer-attributes-duplicate-orders-and-inflate-the-tot",
+      "summary": "",
+      "tags": [
+        "join",
+        "left-join",
+        "dolphindb"
+      ],
+      "author": "Claire",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "NestJS Oracle Query Returns Fewer Records Than Expected When Using Multiple Join",
+      "url": "https://stackoverflow.com/questions/80021071/nestjs-oracle-query-returns-fewer-records-than-expected-when-using-multiple-join",
+      "summary": "",
+      "tags": [
+        "node.js",
+        "oracle-database"
+      ],
+      "author": "Akhil",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Off coding : nlohmann library not found. are there ways to serialize/deserialize JSON text without nlohmann json",
+      "url": "https://stackoverflow.com/questions/80021054/off-coding-nlohmann-library-not-found-are-there-ways-to-serialize-deserialize",
+      "summary": "",
+      "tags": [
+        "c++",
+        "json",
+        "visual-studio"
+      ],
+      "author": "abby",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "Why does a tree-model - 1mo cutoff stop one day before the 30-day cutoff?",
+      "url": "https://stackoverflow.com/questions/80021059/why-does-a-tree-model-1mo-cutoff-stop-one-day-before-the-30-day-cutoff",
+      "summary": "",
+      "tags": [
+        "time-series",
+        "apache-iotdb",
+        "treemodel"
+      ],
+      "author": "Ethan Vale",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Why does a correlated scalar subquery run 10,000 times for just 10 distinct keys in PolarDB for PostgreSQL 18?",
+      "url": "https://stackoverflow.com/questions/80021034/why-does-a-correlated-scalar-subquery-run-10-000-times-for-just-10-distinct-keys",
+      "summary": "",
+      "tags": [
+        "postgresql",
+        "polardb"
+      ],
+      "author": "Changhong Fei",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "SSMA Extension Pack for Oracle not compatible with ODBC 18",
+      "url": "https://stackoverflow.com/questions/80021056/ssma-extension-pack-for-oracle-not-compatible-with-odbc-18",
+      "summary": "",
+      "tags": [
+        "sql-server",
+        "ssl-certificate",
+        "odbc",
+        "database-migration",
+        "sql-server-2019"
+      ],
+      "author": "Krelifaoui Adam",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "What is the preferred way to write a case-based assignment?",
+      "url": "https://stackoverflow.com/questions/80021036/what-is-the-preferred-way-to-write-a-case-based-assignment",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "python"
+      ],
+      "author": "DigitalDetective47",
+      "comments": 3,
+      "score": 0
+    },
+    {
+      "title": "How should I send high-volume email from Salesforce beyond the daily limits while keeping activity on records?",
+      "url": "https://stackoverflow.com/questions/80021055/how-should-i-send-high-volume-email-from-salesforce-beyond-the-daily-limits-whil",
+      "summary": "",
+      "tags": [
+        "tooling-recommendation",
+        "salesforce",
+        "salesforce-marketing-cloud"
+      ],
+      "author": "sivadevaki1212",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "std::cout vs std::println, why is println &quot;safer&quot;?",
+      "url": "https://stackoverflow.com/questions/80020981/stdcout-vs-stdprintln-why-is-println-safer",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "c++",
+        "iostream",
+        "println",
+        "c++26"
+      ],
+      "author": "eeyan_Z",
+      "comments": 1,
+      "score": -3
+    },
+    {
+      "title": "Why is my mmap() call giving me a &quot;Bad file descriptor&quot; error?",
+      "url": "https://stackoverflow.com/questions/80020884/why-is-my-mmap-call-giving-me-a-bad-file-descriptor-error",
+      "summary": "",
+      "tags": [
+        "c",
+        "linux",
+        "mmap",
+        "file-descriptor",
+        "stdio"
+      ],
+      "author": "Aodhan Tonnesen",
+      "comments": 1,
+      "score": 6
+    },
+    {
+      "title": "Tips on optimizing point slope functions on contour points",
+      "url": "https://stackoverflow.com/questions/80021043/tips-on-optimizing-point-slope-functions-on-contour-points",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "python",
+        "image",
+        "opencv",
+        "image-processing"
+      ],
+      "author": "Antigreentea",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "ZSHRC resourcing hangs when containing &#39;antigen theme xxx&#39;",
+      "url": "https://stackoverflow.com/questions/80021025/zshrc-resourcing-hangs-when-containing-antigen-theme-xxx",
+      "summary": "",
+      "tags": [
+        "shell",
+        "themes",
+        "oh-my-zsh",
+        "zshrc"
+      ],
+      "author": "Reza",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Re-presenting a SwiftUI alert right after a button dismisses it sometimes fails",
+      "url": "https://stackoverflow.com/questions/80021011/re-presenting-a-swiftui-alert-right-after-a-button-dismisses-it-sometimes-fails",
+      "summary": "",
+      "tags": [
+        "swiftui"
+      ],
+      "author": "turbootti",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Why does a calibration reading change when I cast it to INT32?",
+      "url": "https://stackoverflow.com/questions/80021042/why-does-a-calibration-reading-change-when-i-cast-it-to-int32",
+      "summary": "",
+      "tags": [
+        "time-series",
+        "apache-iotdb",
+        "tablemodel"
+      ],
+      "author": "Alex Chen",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Need to fix error &quot;System.Drawing.Common is not supported on this platform&quot; when migrating from .NET Framework to .NET Core",
+      "url": "https://stackoverflow.com/questions/80021002/need-to-fix-error-system-drawing-common-is-not-supported-on-this-platform-when",
+      "summary": "",
+      "tags": [
+        "c#",
+        ".net-core",
+        ".net-8.0"
+      ],
+      "author": "spainchaud",
+      "comments": 1,
+      "score": -1
+    },
+    {
+      "title": "Replace ISBN with ISBN + link in HTML files",
+      "url": "https://stackoverflow.com/questions/80021021/replace-isbn-with-isbn-link-in-html-files",
+      "summary": "",
+      "tags": [
+        "arrays",
+        "regex",
+        "string",
+        "perl",
+        "isbn"
+      ],
+      "author": "iembry",
+      "comments": 2,
+      "score": -2
+    },
+    {
+      "title": "Why `lazy from ... import` returns non-lazy names when done after an eager import?",
+      "url": "https://stackoverflow.com/questions/80020978/why-lazy-from-import-returns-non-lazy-names-when-done-after-an-eager-impor",
+      "summary": "",
+      "tags": [
+        "python",
+        "python-import",
+        "lazy-loading",
+        "python-3.15"
+      ],
+      "author": "JadenV15",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "curve_fit() arguments explanation",
+      "url": "https://stackoverflow.com/questions/80021024/curve-fit-arguments-explanation",
+      "summary": "",
+      "tags": [
+        "advice",
+        "python",
+        "scipy",
+        "curve-fitting"
+      ],
+      "author": "Aleksandr Estesnai",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "How to display running time of each test file",
+      "url": "https://stackoverflow.com/questions/80020974/how-to-display-running-time-of-each-test-file",
+      "summary": "",
+      "tags": [
+        "sbt",
+        "scalatest"
+      ],
+      "author": "M. Justin",
+      "comments": 2,
+      "score": 1
+    },
+    {
+      "title": "Graphing abundance of one species across 50 quadrats?",
+      "url": "https://stackoverflow.com/questions/80021027/graphing-abundance-of-one-species-across-50-quadrats",
+      "summary": "",
+      "tags": [
+        "r",
+        "plot"
+      ],
+      "author": "Jay",
+      "comments": 0,
+      "score": -3
+    }
+  ]
+}

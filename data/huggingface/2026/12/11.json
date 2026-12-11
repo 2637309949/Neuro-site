@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T20:49:31.126205+00:00",
+  "source": "huggingface",
+  "count": 30,
+  "columns": [
+    {
+      "name": "模型名",
+      "key": "model",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "下载量",
+      "key": "downloads",
+      "type": "metric",
+      "icon": "Download"
+    },
+    {
+      "name": "点赞数",
+      "key": "likes",
+      "type": "metric",
+      "icon": "Heart"
+    }
+  ],
+  "items": [
+    {
+      "title": "Qwen/Qwen4-35B-A3B",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Image-Text-to-Text",
+      "downloads": 3,
+      "likes": 7900
+    },
+    {
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "model": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 1,
+      "likes": 3170
+    },
+    {
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "model": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 26800000,
+      "likes": 2420
+    },
+    {
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 2,
+      "likes": 1400
+    },
+    {
+      "title": "baidu/Unlimited-SVG",
+      "model": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Image-Text-to-Text",
+      "downloads": 9,
+      "likes": 3060
+    },
+    {
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "model": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "summary": "Automatic Speech Recognition",
+      "downloads": 3,
+      "likes": 747
+    },
+    {
+      "title": "Amazon-FMR/Ergo",
+      "model": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Text Generation",
+      "downloads": 7,
+      "likes": 2930
+    },
+    {
+      "title": "Qwen/Qwen4-35B-A3B-FP8",
+      "model": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "summary": "Image-Text-to-Text",
+      "downloads": 3,
+      "likes": 893
+    },
+    {
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "model": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "summary": "Image-to-Image",
+      "downloads": 1,
+      "likes": 581
+    },
+    {
+      "title": "Nanbeige/Nanbeige4.3-3B",
+      "model": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "summary": "Text Generation",
+      "downloads": 15,
+      "likes": 597
+    },
+    {
+      "title": "openbmb/MiniCPM5-15B-A2.5B",
+      "model": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "summary": "Text Generation",
+      "downloads": 7,
+      "likes": 1210
+    },
+    {
+      "title": "strata-engine/Qwen4-35B-A3B-Strata",
+      "model": "strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "summary": "Text Generation",
+      "downloads": 12,
+      "likes": 814
+    },
+    {
+      "title": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "model": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "summary": "Text Generation",
+      "downloads": 1,
+      "likes": 1320
+    },
+    {
+      "title": "google/medgemma-2-26B-A4B-it",
+      "model": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "summary": "Image-Text-to-Text",
+      "downloads": 7,
+      "likes": 798
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "model": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "summary": "Image-to-Video",
+      "downloads": 14,
+      "likes": 15100
+    },
+    {
+      "title": "GensPI/Vidu-S3",
+      "model": "GensPI/Vidu-S3",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "summary": "Image-to-Video",
+      "downloads": 8,
+      "likes": 506
+    },
+    {
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Image-Text-to-Text",
+      "downloads": 10,
+      "likes": 4150
+    },
+    {
+      "title": "black-forest-labs/flung-8b",
+      "model": "black-forest-labs/flung-8b",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "summary": "Text Generation",
+      "downloads": 6,
+      "likes": 529
+    },
+    {
+      "title": "jesdga/Qwen4-35B-A3B-Basalt",
+      "model": "jesdga/Qwen4-35B-A3B-Basalt",
+      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "summary": "Updated",
+      "downloads": 1,
+      "likes": 571
+    },
+    {
+      "title": "google/medgemma-2-E4B-it",
+      "model": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "summary": "Any-to-Any",
+      "downloads": 7,
+      "likes": 681
+    },
+    {
+      "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "model": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "summary": "Updated",
+      "downloads": 3,
+      "likes": 477
+    },
+    {
+      "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "model": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 34500000,
+      "likes": 738
+    },
+    {
+      "title": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "model": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "summary": "Image-Text-to-Text",
+      "downloads": 6,
+      "likes": 703
+    },
+    {
+      "title": "LumineResearch/Lumine2",
+      "model": "LumineResearch/Lumine2",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "summary": "Image-Text-to-Text",
+      "downloads": 9,
+      "likes": 786
+    },
+    {
+      "title": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "model": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "summary": "Image-Text-to-Text",
+      "downloads": 6,
+      "likes": 688
+    },
+    {
+      "title": "CohereLabs/cohere-transcribe-2.0-nano",
+      "model": "CohereLabs/cohere-transcribe-2.0-nano",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "summary": "Automatic Speech Recognition",
+      "downloads": 3,
+      "likes": 395
+    },
+    {
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "model": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "summary": "Image-to-Image",
+      "downloads": 1,
+      "likes": 335
+    },
+    {
+      "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "model": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 1,
+      "likes": 304
+    },
+    {
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "model": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "summary": "Image-Text-to-Text",
+      "downloads": 6,
+      "likes": 1070
+    },
+    {
+      "title": "Cactus-Compute/mirage",
+      "model": "Cactus-Compute/mirage",
+      "url": "https://huggingface.co/Cactus-Compute/mirage",
+      "summary": "Image-Text-to-Text",
+      "downloads": 7,
+      "likes": 794
+    }
+  ]
+}

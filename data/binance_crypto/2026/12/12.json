@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T16:20:38.389504+00:00",
+  "source": "binance_crypto",
+  "count": 30,
+  "columns": [
+    {
+      "name": "币种",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "涨跌幅",
+      "key": "change",
+      "type": "metric",
+      "directionToggle": true
+    },
+    {
+      "name": "最新价",
+      "key": "price",
+      "type": "text"
+    },
+    {
+      "name": "24h成交额",
+      "key": "volume",
+      "type": "metric"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "CYPHB/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/CYPHB_USDT",
+      "summary": "",
+      "change": "736.80%",
+      "price": "10.46",
+      "volume": 321152
+    },
+    {
+      "title": "AT/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/AT_USDT",
+      "summary": "",
+      "change": "261.43%",
+      "price": "0.1518",
+      "volume": 42117606
+    },
+    {
+      "title": "PREDICT/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/PREDICT_USDT",
+      "summary": "",
+      "change": "190.45%",
+      "price": "0.8423",
+      "volume": 41332332
+    },
+    {
+      "title": "CREAM/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/CREAM_USDT",
+      "summary": "",
+      "change": "65.35%",
+      "price": "2.1",
+      "volume": 276098
+    },
+    {
+      "title": "MINIMAXB/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/MINIMAXB_USDT",
+      "summary": "",
+      "change": "29.64%",
+      "price": "31.8",
+      "volume": 1722737
+    },
+    {
+      "title": "BARD/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/BARD_USDT",
+      "summary": "",
+      "change": "27.96%",
+      "price": "0.0723",
+      "volume": 12052053
+    },
+    {
+      "title": "NOM/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/NOM_USDT",
+      "summary": "",
+      "change": "25.60%",
+      "price": "0.001207",
+      "volume": 3024632
+    },
+    {
+      "title": "ZKC/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/ZKC_USDT",
+      "summary": "",
+      "change": "21.59%",
+      "price": "0.0214",
+      "volume": 5212685
+    },
+    {
+      "title": "PORTAL/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/PORTAL_USDT",
+      "summary": "",
+      "change": "20.73%",
+      "price": "0.02143",
+      "volume": 8621335
+    },
+    {
+      "title": "KDA/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/KDA_USDT",
+      "summary": "",
+      "change": "17.65%",
+      "price": "0.006",
+      "volume": 343775
+    },
+    {
+      "title": "BABY/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/BABY_USDT",
+      "summary": "",
+      "change": "16.34%",
+      "price": "0.00584",
+      "volume": 8384866
+    },
+    {
+      "title": "1000CHEEMS/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/1000CHEEMS_USDT",
+      "summary": "",
+      "change": "15.67%",
+      "price": "0.00031",
+      "volume": 3037662
+    },
+    {
+      "title": "CLV/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/CLV_USDT",
+      "summary": "",
+      "change": "13.97%",
+      "price": "0.02937",
+      "volume": 349015
+    },
+    {
+      "title": "HEI/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/HEI_USDT",
+      "summary": "",
+      "change": "12.78%",
+      "price": "0.045",
+      "volume": 3041842
+    },
+    {
+      "title": "WOO/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/WOO_USDT",
+      "summary": "",
+      "change": "12.58%",
+      "price": "0.0128",
+      "volume": 12844895
+    },
+    {
+      "title": "HEMI/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/HEMI_USDT",
+      "summary": "",
+      "change": "12.05%",
+      "price": "0.00251",
+      "volume": 3083574
+    },
+    {
+      "title": "JOE/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/JOE_USDT",
+      "summary": "",
+      "change": "11.52%",
+      "price": "0.0184",
+      "volume": 876073
+    },
+    {
+      "title": "DIA/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/DIA_USDT",
+      "summary": "",
+      "change": "11.49%",
+      "price": "0.1087",
+      "volume": 829480
+    },
+    {
+      "title": "ALGO/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/ALGO_USDT",
+      "summary": "",
+      "change": "11.36%",
+      "price": "0.1039",
+      "volume": 16213905
+    },
+    {
+      "title": "MARSCOIN/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/MARSCOIN_USDT",
+      "summary": "",
+      "change": "11.29%",
+      "price": "0.0404",
+      "volume": 5308007
+    },
+    {
+      "title": "HOOK/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/HOOK_USDT",
+      "summary": "",
+      "change": "9.86%",
+      "price": "0.0078",
+      "volume": 280469
+    },
+    {
+      "title": "ROBO/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/ROBO_USDT",
+      "summary": "",
+      "change": "9.24%",
+      "price": "0.0026",
+      "volume": 836487
+    },
+    {
+      "title": "GIGGLE/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/GIGGLE_USDT",
+      "summary": "",
+      "change": "8.97%",
+      "price": "17.49",
+      "volume": 1946732
+    },
+    {
+      "title": "ELF/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/ELF_USDT",
+      "summary": "",
+      "change": "8.81%",
+      "price": "0.2272",
+      "volume": 636800
+    },
+    {
+      "title": "REN/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/REN_USDT",
+      "summary": "",
+      "change": "8.48%",
+      "price": "0.04274",
+      "volume": 476205
+    },
+    {
+      "title": "FLM/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/FLM_USDT",
+      "summary": "",
+      "change": "8.44%",
+      "price": "0.0167",
+      "volume": 258943
+    },
+    {
+      "title": "MMT/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/MMT_USDT",
+      "summary": "",
+      "change": "8.12%",
+      "price": "0.1132",
+      "volume": 5938485
+    },
+    {
+      "title": "OG/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/OG_USDT",
+      "summary": "",
+      "change": "7.13%",
+      "price": "1.458",
+      "volume": 291783
+    },
+    {
+      "title": "OPN/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/OPN_USDT",
+      "summary": "",
+      "change": "6.92%",
+      "price": "0.0278",
+      "volume": 1614160
+    },
+    {
+      "title": "BLUR/USDT",
+      "url": "https://www.binance.com/zh-CN/trade/BLUR_USDT",
+      "summary": "",
+      "change": "6.31%",
+      "price": "0.00354",
+      "volume": 4459469
+    }
+  ]
+}

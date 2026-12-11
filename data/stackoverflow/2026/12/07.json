@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:46:10.528969+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Can a lazy import be resolved without being replaced?",
+      "url": "https://stackoverflow.com/questions/80020680/can-a-lazy-import-be-resolved-without-being-replaced",
+      "summary": "",
+      "tags": [
+        "python",
+        "namespaces",
+        "python-import",
+        "lazy-loading",
+        "python-3.15"
+      ],
+      "author": "JadenV15",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Azurite BlobStorage throws BadRequest 400 when running from docker",
+      "url": "https://stackoverflow.com/questions/80020686/azurite-blobstorage-throws-badrequest-400-when-running-from-docker",
+      "summary": "",
+      "tags": [
+        "c#",
+        "azure-blob-storage",
+        "testcontainers",
+        "azurite"
+      ],
+      "author": "Liero",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How to import jQuery in Vue3 project",
+      "url": "https://stackoverflow.com/questions/80020674/how-to-import-jquery-in-vue3-project",
+      "summary": "",
+      "tags": [
+        "jquery",
+        "vuejs3"
+      ],
+      "author": "user30935374",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Docker sandbox run error: cannot create sandbox: failed to run sandbox container",
+      "url": "https://stackoverflow.com/questions/80020672/docker-sandbox-run-error-cannot-create-sandbox-failed-to-run-sandbox-container",
+      "summary": "",
+      "tags": [
+        "docker",
+        "sandbox"
+      ],
+      "author": "Lukasz Dynowski",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Instruction Fusion in x86 and RISC",
+      "url": "https://stackoverflow.com/questions/80020664/instruction-fusion-in-x86-and-risc",
+      "summary": "",
+      "tags": [
+        "assembly",
+        "x86-64",
+        "cpu",
+        "cpu-architecture",
+        "risc"
+      ],
+      "author": "MankPan",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Databricks vs Snowflake: Which Should a Beginner Choose for Data Engineering in India?",
+      "url": "https://stackoverflow.com/questions/80020666/databricks-vs-snowflake-which-should-a-beginner-choose-for-data-engineering-in",
+      "summary": "",
+      "tags": [
+        "pyspark",
+        "snowflake-cloud-data-platform",
+        "databricks",
+        "data-engineering"
+      ],
+      "author": "96 Sahil Patil",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "CCDIK calls dead lock when apply it to local rotation",
+      "url": "https://stackoverflow.com/questions/80020642/ccdik-calls-dead-lock-when-apply-it-to-local-rotation",
+      "summary": "",
+      "tags": [
+        "c#",
+        "unity-game-engine",
+        "procedural-generation",
+        "skeletal-animation"
+      ],
+      "author": "Qin Yanfei",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Call a function for every img",
+      "url": "https://stackoverflow.com/questions/80020633/call-a-function-for-every-img",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html",
+        "css"
+      ],
+      "author": "camwormy",
+      "comments": 2,
+      "score": 0
+    },
+    {
+      "title": "Does YouTube Shopping auto-tagging apply to Shorts uploaded via the Data API (videos.insert)?",
+      "url": "https://stackoverflow.com/questions/80020662/does-youtube-shopping-auto-tagging-apply-to-shorts-uploaded-via-the-data-api-vi",
+      "summary": "",
+      "tags": [
+        "youtube-api",
+        "youtube-data-api"
+      ],
+      "author": "juls",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How to Integrate Natural Language Queries with MarkLogic Database Using AI/LLM?",
+      "url": "https://stackoverflow.com/questions/80020651/how-to-integrate-natural-language-queries-with-marklogic-database-using-ai-llm",
+      "summary": "",
+      "tags": [
+        "marklogic"
+      ],
+      "author": "Arunjay",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "How to write this C code without bunch of for loops?",
+      "url": "https://stackoverflow.com/questions/80020540/how-to-write-this-c-code-without-bunch-of-for-loops",
+      "summary": "",
+      "tags": [
+        "c",
+        "multidimensional-array"
+      ],
+      "author": "Philip",
+      "comments": 5,
+      "score": 8
+    },
+    {
+      "title": "How to Design a Reliable Shared Messaging Library for Event Publication, Failure Classification, and Safe Retries in Distributed Systems?",
+      "url": "https://stackoverflow.com/questions/80020640/how-to-design-a-reliable-shared-messaging-library-for-event-publication-failure",
+      "summary": "",
+      "tags": [
+        "distributed-computing"
+      ],
+      "author": "Uttej Srinivas Kati",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "How to fix unstable response and steady-state error in a python RK4 state space PD controller simulation",
+      "url": "https://stackoverflow.com/questions/80020610/how-to-fix-unstable-response-and-steady-state-error-in-a-python-rk4-state-space",
+      "summary": "",
+      "tags": [
+        "python",
+        "runge-kutta",
+        "numerical-computing"
+      ],
+      "author": "Corbin Penrod",
+      "comments": 0,
+      "score": 3
+    },
+    {
+      "title": "best way to handle to catch exception not defined in all environments",
+      "url": "https://stackoverflow.com/questions/80020598/best-way-to-handle-to-catch-exception-not-defined-in-all-environments",
+      "summary": "",
+      "tags": [
+        "python",
+        "exception",
+        "cpython",
+        "adafruit-circuitpython"
+      ],
+      "author": "Vlad",
+      "comments": 1,
+      "score": 4
+    },
+    {
+      "title": "Why does a shift summary split each equipment state into several SESSION windows?",
+      "url": "https://stackoverflow.com/questions/80020636/why-does-a-shift-summary-split-each-equipment-state-into-several-session-windows",
+      "summary": "",
+      "tags": [
+        "time-series",
+        "apache-iotdb",
+        "tablemodel"
+      ],
+      "author": "Alex Chen",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Drop the filename from the full path",
+      "url": "https://stackoverflow.com/questions/80020621/drop-the-filename-from-the-full-path",
+      "summary": "",
+      "tags": [
+        "autotools",
+        "unixodbc"
+      ],
+      "author": "Igor",
+      "comments": 1,
+      "score": -1
+    },
+    {
+      "title": "Change default auto-completed package import in Visual Studio IntelliSense",
+      "url": "https://stackoverflow.com/questions/80020606/change-default-auto-completed-package-import-in-visual-studio-intellisense",
+      "summary": "",
+      "tags": [
+        "c#",
+        "visual-studio",
+        "visual-studio-2022",
+        "intellisense"
+      ],
+      "author": "Robin",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Does any SDL function change the rounding mode in the MXCSR register?",
+      "url": "https://stackoverflow.com/questions/80020613/does-any-sdl-function-change-the-rounding-mode-in-the-mxcsr-register",
+      "summary": "",
+      "tags": [
+        "c++",
+        "floating-point",
+        "x86-64",
+        "rounding",
+        "sdl"
+      ],
+      "author": "catloverxx",
+      "comments": 0,
+      "score": 3
+    },
+    {
+      "title": "Which API controls the avatar shown on Azure Repos pull request comments from a service principal?",
+      "url": "https://stackoverflow.com/questions/80020628/which-api-controls-the-avatar-shown-on-azure-repos-pull-request-comments-from-a",
+      "summary": "",
+      "tags": [
+        "azure-devops",
+        "azure-devops-rest-api"
+      ],
+      "author": "xianchao",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How to deal with empty elements of an array?",
+      "url": "https://stackoverflow.com/questions/80020586/how-to-deal-with-empty-elements-of-an-array",
+      "summary": "",
+      "tags": [
+        "arrays",
+        "perl"
+      ],
+      "author": "nonoleta7",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "transformers, pytorch: fine-tuning some LLMs (~12B parameters) on GPU causes nan grads",
+      "url": "https://stackoverflow.com/questions/80020584/transformers-pytorch-fine-tuning-some-llms-12b-parameters-on-gpu-causes-nan",
+      "summary": "",
+      "tags": [
+        "python",
+        "pytorch",
+        "cuda",
+        "huggingface-transformers"
+      ],
+      "author": "Jigsaw",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Updated Lambda function from Node.js 22 to 26 and now getting response from Alexa Skill &quot;There was a problem with the requested skill&#39;s response&quot;",
+      "url": "https://stackoverflow.com/questions/80020604/updated-lambda-function-from-node-js-22-to-26-and-now-getting-response-from-alex",
+      "summary": "",
+      "tags": [
+        "aws-lambda",
+        "alexa-smart-home-skill"
+      ],
+      "author": "qqaazzmlp",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Inference engineering",
+      "url": "https://stackoverflow.com/questions/80020600/inference-engineering",
+      "summary": "",
+      "tags": [
+        "advice",
+        "inference-engine"
+      ],
+      "author": "Johnbel",
+      "comments": 0,
+      "score": -10
+    },
+    {
+      "title": "How do I fix this triangle?",
+      "url": "https://stackoverflow.com/questions/80020504/how-do-i-fix-this-triangle",
+      "summary": "",
+      "tags": [
+        "c#",
+        "math",
+        "rotation",
+        "vertices",
+        "raylib"
+      ],
+      "author": "wintrdev",
+      "comments": 3,
+      "score": 3
+    },
+    {
+      "title": "How to incrementally learn about pointers until I know how to make super complex declarations?",
+      "url": "https://stackoverflow.com/questions/80020559/how-to-incrementally-learn-about-pointers-until-i-know-how-to-make-super-complex",
+      "summary": "",
+      "tags": [
+        "advice",
+        "c",
+        "pointers",
+        "function-pointers",
+        "declaration"
+      ],
+      "author": "Game Development",
+      "comments": 1,
+      "score": -10
+    },
+    {
+      "title": "What is the correct terminology for methods defined on a metaclass?",
+      "url": "https://stackoverflow.com/questions/80020556/what-is-the-correct-terminology-for-methods-defined-on-a-metaclass",
+      "summary": "",
+      "tags": [
+        "python",
+        "methods",
+        "terminology",
+        "metaclass"
+      ],
+      "author": "JadenV15",
+      "comments": 2,
+      "score": 3
+    },
+    {
+      "title": "What happens if I modify sys.lazy_modules?",
+      "url": "https://stackoverflow.com/questions/80020551/what-happens-if-i-modify-sys-lazy-modules",
+      "summary": "",
+      "tags": [
+        "python",
+        "python-import",
+        "lazy-loading",
+        "python-3.15"
+      ],
+      "author": "JadenV15",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Android Battery Optimizations",
+      "url": "https://stackoverflow.com/questions/80020595/android-battery-optimizations",
+      "summary": "",
+      "tags": [
+        "advice",
+        "google-play"
+      ],
+      "author": "Batu",
+      "comments": 0,
+      "score": -12
+    },
+    {
+      "title": "Why didn&#39;t postponed annotations become the default?",
+      "url": "https://stackoverflow.com/questions/80020569/why-didnt-postponed-annotations-become-the-default",
+      "summary": "",
+      "tags": [
+        "python",
+        "annotations",
+        "python-typing"
+      ],
+      "author": "JadenV15",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "How do I map the property of one class to another using Mapster in ASP.NET Core 10",
+      "url": "https://stackoverflow.com/questions/80020575/how-do-i-map-the-property-of-one-class-to-another-using-mapster-in-asp-net-core",
+      "summary": "",
+      "tags": [
+        "c#",
+        "asp.net-core",
+        ".net-10.0",
+        "mapster"
+      ],
+      "author": "DeltaJuliet2k",
+      "comments": 0,
+      "score": 0
+    }
+  ]
+}
