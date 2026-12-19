@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:05:01.160192+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Can I connect my laptop with multiple input devices with a USB hub",
+      "url": "https://stackoverflow.com/questions/80022229/can-i-connect-my-laptop-with-multiple-input-devices-with-a-usb-hub",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "peripherals"
+      ],
+      "author": "he1looooo",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "How to create &quot;specific versions&quot; of a C++ Class?",
+      "url": "https://stackoverflow.com/questions/80021213/how-to-create-specific-versions-of-a-c-class",
+      "summary": "",
+      "tags": [
+        "c++",
+        "oop",
+        "terminology"
+      ],
+      "author": "Maxence &#39;xOUXOUUU&#39; MB",
+      "comments": 3,
+      "score": -1
+    },
+    {
+      "title": "Memory access error while attributing value to array",
+      "url": "https://stackoverflow.com/questions/80021206/memory-access-error-while-attributing-value-to-array",
+      "summary": "",
+      "tags": [
+        "c",
+        "windows",
+        "memory",
+        "codeblocks"
+      ],
+      "author": "Rayan Rami",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Why is None special-cased in type hints, but not Ellipsis or NotImplemented",
+      "url": "https://stackoverflow.com/questions/80021185/why-is-none-special-cased-in-type-hints-but-not-ellipsis-or-notimplemented",
+      "summary": "",
+      "tags": [
+        "python",
+        "python-typing"
+      ],
+      "author": "JadenV15",
+      "comments": 3,
+      "score": -2
+    },
+    {
+      "title": "Visual Studio Code not recognizing System.Collections or other libraries",
+      "url": "https://stackoverflow.com/questions/80021198/visual-studio-code-not-recognizing-system-collections-or-other-libraries",
+      "summary": "",
+      "tags": [
+        "c#",
+        "vs-code"
+      ],
+      "author": "Matthew Janosik",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "sys.path_importer_cache.clear() vs importlib.invalidate_caches()",
+      "url": "https://stackoverflow.com/questions/80021173/sys-path-importer-cache-clear-vs-importlib-invalidate-caches",
+      "summary": "",
+      "tags": [
+        "python",
+        "python-import"
+      ],
+      "author": "JadenV15",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Gemini Enterprise pay as you go plan is giving 429 RESOURCE_EXHAUSTED (LLM_OVERLOADED)",
+      "url": "https://stackoverflow.com/questions/80021212/gemini-enterprise-pay-as-you-go-plan-is-giving-429-resource-exhausted-llm-overl",
+      "summary": "",
+      "tags": [
+        "google-cloud-platform",
+        "google-gemini"
+      ],
+      "author": "rustyx",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "In C++ 26, Why mutex not protecting the counter even after lock?",
+      "url": "https://stackoverflow.com/questions/80021157/in-c-26-why-mutex-not-protecting-the-counter-even-after-lock",
+      "summary": "",
+      "tags": [
+        "c++",
+        "c++26"
+      ],
+      "author": "Sunny Goud",
+      "comments": 1,
+      "score": -5
+    },
+    {
+      "title": "Please Advice - Which Azure certification would make sense for my experience?",
+      "url": "https://stackoverflow.com/questions/80021211/please-advice-which-azure-certification-would-make-sense-for-my-experience",
+      "summary": "",
+      "tags": [
+        "advice",
+        "azure",
+        "certificate"
+      ],
+      "author": "A Newbie",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "How to select elements from a list excluding a separate list?",
+      "url": "https://stackoverflow.com/questions/80021191/how-to-select-elements-from-a-list-excluding-a-separate-list",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "author": "Maldini3",
+      "comments": 3,
+      "score": -2
+    },
+    {
+      "title": "Does #pragma pack(push, 1) cause undefined behavior or performance issues on ARM64 in C?",
+      "url": "https://stackoverflow.com/questions/80021201/does-pragma-packpush-1-cause-undefined-behavior-or-performance-issues-on-arm",
+      "summary": "",
+      "tags": [
+        "c",
+        "gcc",
+        "serialization",
+        "arm64",
+        "memory-alignment"
+      ],
+      "author": "Shz3x2",
+      "comments": 0,
+      "score": 3
+    },
+    {
+      "title": "When creating a class that contains another class in Python, should I have the outer class construct the objects itself or pass them in constructed?",
+      "url": "https://stackoverflow.com/questions/80021167/when-creating-a-class-that-contains-another-class-in-python-should-i-have-the-o",
+      "summary": "",
+      "tags": [
+        "python",
+        "class",
+        "containers"
+      ],
+      "author": "kawa",
+      "comments": 2,
+      "score": -4
+    },
+    {
+      "title": "Pytest create reusable object",
+      "url": "https://stackoverflow.com/questions/80021108/pytest-create-reusable-object",
+      "summary": "",
+      "tags": [
+        "python",
+        "sqlalchemy",
+        "pytest",
+        "fastapi"
+      ],
+      "author": "xAvareS",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "How should MCP servers handle network diagnostics when IPv4 and IPv6 return different results?",
+      "url": "https://stackoverflow.com/questions/80021195/how-should-mcp-servers-handle-network-diagnostics-when-ipv4-and-ipv6-return-diff",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "model-context-protocol"
+      ],
+      "author": "Overclocked",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "SwiftUI List with nested DisclousureGroup: &quot;Expand all&quot; freezes the UI",
+      "url": "https://stackoverflow.com/questions/80021204/swiftui-list-with-nested-disclousuregroup-expand-all-freezes-the-ui",
+      "summary": "",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "author": "turbootti",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "How to break out of this while loop?",
+      "url": "https://stackoverflow.com/questions/80021178/how-to-break-out-of-this-while-loop",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "author": "PolymathCarlos",
+      "comments": 1,
+      "score": -8
+    },
+    {
+      "title": "Why does `lazy from` act eagerly for many stdlib imports?",
+      "url": "https://stackoverflow.com/questions/80021160/why-does-lazy-from-act-eagerly-for-many-stdlib-imports",
+      "summary": "",
+      "tags": [
+        "python",
+        "python-import",
+        "lazy-loading",
+        "python-3.15"
+      ],
+      "author": "JadenV15",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Performing Arithmetic in UEFI .nsh scripts",
+      "url": "https://stackoverflow.com/questions/80021176/performing-arithmetic-in-uefi-nsh-scripts",
+      "summary": "",
+      "tags": [
+        "uefi"
+      ],
+      "author": "k1dfr0std",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Im&#39; trying to fit elements almost like a book, (pane)--Fit items into screen",
+      "url": "https://stackoverflow.com/questions/80021183/im-trying-to-fit-elements-almost-like-a-book-pane-fit-items-into-screen",
+      "summary": "",
+      "tags": [
+        "java",
+        "robot"
+      ],
+      "author": "Elise Bj&#246;rklund",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Does co_await promise returning imply the co_spawn(..., use_promise) coroutine frame has been destroyed?",
+      "url": "https://stackoverflow.com/questions/80021088/does-co-await-promise-returning-imply-the-co-spawn-use-promise-coroutine-f",
+      "summary": "",
+      "tags": [
+        "c++",
+        "boost-asio",
+        "asio"
+      ],
+      "author": "kaho J",
+      "comments": 1,
+      "score": 5
+    },
+    {
+      "title": "How to make specific iterations have different styling using classes?",
+      "url": "https://stackoverflow.com/questions/80021117/how-to-make-specific-iterations-have-different-styling-using-classes",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html",
+        "css"
+      ],
+      "author": "hello",
+      "comments": 3,
+      "score": 1
+    },
+    {
+      "title": "How to interleave two columns when viewed on mobile",
+      "url": "https://stackoverflow.com/questions/80021154/how-to-interleave-two-columns-when-viewed-on-mobile",
+      "summary": "",
+      "tags": [
+        "css"
+      ],
+      "author": "Bryan Wright",
+      "comments": 2,
+      "score": -3
+    },
+    {
+      "title": "stopifnot() returns &quot;Error: ... is not TRUE&quot; when using %in% to compare two vectors",
+      "url": "https://stackoverflow.com/questions/80021126/stopifnot-returns-error-is-not-true-when-using-in-to-compare-two-vect",
+      "summary": "",
+      "tags": [
+        "r"
+      ],
+      "author": "Alexis MIDUGI",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "How to prevent duplicate JSON-LD structured data in WordPress?",
+      "url": "https://stackoverflow.com/questions/80021155/how-to-prevent-duplicate-json-ld-structured-data-in-wordpress",
+      "summary": "",
+      "tags": [
+        "php",
+        "wordpress",
+        "yoast"
+      ],
+      "author": "Moxi Web Services",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "How can I allow devdependencies of my node project to be optionally installed in someone else&#39;s node project so they can run my build scripts?",
+      "url": "https://stackoverflow.com/questions/80021139/how-can-i-allow-devdependencies-of-my-node-project-to-be-optionally-installed-in",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "node.js",
+        "dependencies",
+        "esbuild"
+      ],
+      "author": "Jonathan",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "How to mark individual prompt messages as &quot;system&quot;",
+      "url": "https://stackoverflow.com/questions/80021122/how-to-mark-individual-prompt-messages-as-system",
+      "summary": "",
+      "tags": [
+        "python",
+        "model-context-protocol"
+      ],
+      "author": "invalid syntax",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "I&#39;m trying to find a good way to a product that has a one to many relationship",
+      "url": "https://stackoverflow.com/questions/80021111/im-trying-to-find-a-good-way-to-a-product-that-has-a-one-to-many-relationship",
+      "summary": "",
+      "tags": [
+        "database",
+        "postgresql",
+        "database-design",
+        "supabase-database"
+      ],
+      "author": "Omar",
+      "comments": 1,
+      "score": -4
+    },
+    {
+      "title": "How will AI agents reshape the future of software developers and freelancers?",
+      "url": "https://stackoverflow.com/questions/80021152/how-will-ai-agents-reshape-the-future-of-software-developers-and-freelancers",
+      "summary": "",
+      "tags": [
+        "advice",
+        "artificial-intelligence"
+      ],
+      "author": "lajili houssem",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "iOS 26: Google sign-in hangs after typing email in ASWebAuthenticationSession (expo-web-browser openAuthSessionAsync)",
+      "url": "https://stackoverflow.com/questions/80021172/ios-26-google-sign-in-hangs-after-typing-email-in-aswebauthenticationsession-e",
+      "summary": "",
+      "tags": [
+        "react-native",
+        "expo",
+        "keycloak",
+        "google-sso",
+        "expo-auth-session"
+      ],
+      "author": "Jasleen Kaur",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Deserializing JSON starting with a list - no data received",
+      "url": "https://stackoverflow.com/questions/80021083/deserializing-json-starting-with-a-list-no-data-received",
+      "summary": "",
+      "tags": [
+        "c#",
+        "json-deserialization",
+        "system.text.json"
+      ],
+      "author": "Jean-David Lanz",
+      "comments": 1,
+      "score": 0
+    }
+  ]
+}

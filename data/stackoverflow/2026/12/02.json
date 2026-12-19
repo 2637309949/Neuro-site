@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T23:45:16.410002+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "How do I get the n largest elements from an array?",
+      "url": "https://stackoverflow.com/questions/80019766/how-do-i-get-the-n-largest-elements-from-an-array",
+      "summary": "",
+      "tags": [
+        "javascript"
+      ],
+      "author": "aloisdg",
+      "comments": 1,
+      "score": -5
+    },
+    {
+      "title": "Gentoo Network Configuration Problems",
+      "url": "https://stackoverflow.com/questions/80019769/gentoo-network-configuration-problems",
+      "summary": "",
+      "tags": [
+        "linux",
+        "network-programming",
+        "configuration",
+        "wifi",
+        "gentoo"
+      ],
+      "author": "Ye_Shaiyoe",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "Custom bootloader fails to boot with QEMU",
+      "url": "https://stackoverflow.com/questions/80019765/custom-bootloader-fails-to-boot-with-qemu",
+      "summary": "",
+      "tags": [
+        "c",
+        "function",
+        "macros"
+      ],
+      "author": "p1xel12",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Any other useful tools for collecting data within the columns of excel",
+      "url": "https://stackoverflow.com/questions/80019757/any-other-useful-tools-for-collecting-data-within-the-columns-of-excel",
+      "summary": "",
+      "tags": [
+        "excel",
+        "string",
+        "project",
+        "azure-cognitive-services",
+        "psychopy"
+      ],
+      "author": "aaronadventures",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "Gradient animation doesn&#39;t behave as expected when the gradient angle is not parallel (e.g. 135&#186;)",
+      "url": "https://stackoverflow.com/questions/80019753/gradient-animation-doesnt-behave-as-expected-when-the-gradient-angle-is-not-par",
+      "summary": "",
+      "tags": [
+        "html",
+        "css",
+        "css-animations",
+        "css-gradients"
+      ],
+      "author": "Alexito",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Stuck in a reboot loop from a Task Scheduler trigger",
+      "url": "https://stackoverflow.com/questions/80019764/stuck-in-a-reboot-loop-from-a-task-scheduler-trigger",
+      "summary": "",
+      "tags": [
+        "windows",
+        "loops",
+        "vmware",
+        "event-log",
+        "windows-task-scheduler"
+      ],
+      "author": "Shams",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Why are exception handler parameters excluded from NRVO in C++?",
+      "url": "https://stackoverflow.com/questions/80019723/why-are-exception-handler-parameters-excluded-from-nrvo-in-c",
+      "summary": "",
+      "tags": [
+        "advice",
+        "c++",
+        "language-lawyer",
+        "copy-elision",
+        "return-value-optimization"
+      ],
+      "author": "R.A",
+      "comments": 2,
+      "score": -1
+    },
+    {
+      "title": "DDL SQL Scripts - Imperative vs. Declarative Approach",
+      "url": "https://stackoverflow.com/questions/80019754/ddl-sql-scripts-imperative-vs-declarative-approach",
+      "summary": "",
+      "tags": [
+        "snowflake-cloud-data-platform"
+      ],
+      "author": "Lukasz Szozda",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "If CUDA code runs on an NVIDIA A800, is it guaranteed to run on an A100?",
+      "url": "https://stackoverflow.com/questions/80019751/if-cuda-code-runs-on-an-nvidia-a800-is-it-guaranteed-to-run-on-an-a100",
+      "summary": "",
+      "tags": [
+        "cuda",
+        "gpu",
+        "nvidia",
+        "compatibility"
+      ],
+      "author": "Franck Dernoncourt",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "how to set hotkey for windows terminal? pinned screenshot in body",
+      "url": "https://stackoverflow.com/questions/80019749/how-to-set-hotkey-for-windows-terminal-pinned-screenshot-in-body",
+      "summary": "",
+      "tags": [
+        "windows",
+        "windows-terminal"
+      ],
+      "author": "blackbrooks",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "Remember the terms for creating queries in sql",
+      "url": "https://stackoverflow.com/questions/80019748/remember-the-terms-for-creating-queries-in-sql",
+      "summary": "",
+      "tags": [
+        "sql",
+        "google-bigquery"
+      ],
+      "author": "Johnny Haskins",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Making a breakout type game; unable to disable collision on the bottom Y axis",
+      "url": "https://stackoverflow.com/questions/80019728/making-a-breakout-type-game-unable-to-disable-collision-on-the-bottom-y-axis",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "canvas"
+      ],
+      "author": "moongoose",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How to send emails with TIdSMTP on Windows Server 2022 in a 64-bit app?",
+      "url": "https://stackoverflow.com/questions/80019715/how-to-send-emails-with-tidsmtp-on-windows-server-2022-in-a-64-bit-app",
+      "summary": "",
+      "tags": [
+        "delphi",
+        "indy",
+        "indy10",
+        "delphi-12-athens"
+      ],
+      "author": "delphirules",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "System V Calling Convention w/ x86_64 asm",
+      "url": "https://stackoverflow.com/questions/80019684/system-v-calling-convention-w-x86-64-asm",
+      "summary": "",
+      "tags": [
+        "assembly",
+        "x86-64",
+        "calling-convention"
+      ],
+      "author": "Destructor_Ben",
+      "comments": 1,
+      "score": 5
+    },
+    {
+      "title": "Array can’t be sorted depending on variables in its data group",
+      "url": "https://stackoverflow.com/questions/80019709/array-can-t-be-sorted-depending-on-variables-in-its-data-group",
+      "summary": "",
+      "tags": [
+        "cobol",
+        "gnucobol"
+      ],
+      "author": "Motiss",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Mercurial extensions missing",
+      "url": "https://stackoverflow.com/questions/80019654/mercurial-extensions-missing",
+      "summary": "",
+      "tags": [
+        "windows",
+        "mercurial"
+      ],
+      "author": "LuC",
+      "comments": 1,
+      "score": 5
+    },
+    {
+      "title": "Invalid Chai property ERROR in Vitest while testing the input type",
+      "url": "https://stackoverflow.com/questions/80019720/invalid-chai-property-error-in-vitest-while-testing-the-input-type",
+      "summary": "",
+      "tags": [
+        "reactjs",
+        "react-native",
+        "react-testing-library",
+        "vitest"
+      ],
+      "author": "Xaver7632",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Where does a pointer to array of 3 ints point and what happens when it&#39;s incremented?",
+      "url": "https://stackoverflow.com/questions/80019534/where-does-a-pointer-to-array-of-3-ints-point-and-what-happens-when-its-increme",
+      "summary": "",
+      "tags": [
+        "arrays",
+        "c",
+        "pointers",
+        "memory"
+      ],
+      "author": "Game Development",
+      "comments": 6,
+      "score": 8
+    },
+    {
+      "title": "Visual C# inheritance overriding OnPaint",
+      "url": "https://stackoverflow.com/questions/80019683/visual-c-inheritance-overriding-onpaint",
+      "summary": "",
+      "tags": [
+        "c#",
+        "inheritance"
+      ],
+      "author": "GrahamRounce ",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Creating Linear Search Functions and also wondering if I am just a newbie or if there is a problem with my device or program files",
+      "url": "https://stackoverflow.com/questions/80019582/creating-linear-search-functions-and-also-wondering-if-i-am-just-a-newbie-or-if",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "author": "Kat",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Printing items from file",
+      "url": "https://stackoverflow.com/questions/80019706/printing-items-from-file",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "author": "Noah Powers iLEAD Student",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "Complexity of an algorithm to find the number of stretches in an array",
+      "url": "https://stackoverflow.com/questions/80019645/complexity-of-an-algorithm-to-find-the-number-of-stretches-in-an-array",
+      "summary": "",
+      "tags": [
+        "arrays",
+        "algorithm"
+      ],
+      "author": "n.m.is-an-unemployed-ai-agent",
+      "comments": 3,
+      "score": 1
+    },
+    {
+      "title": "Tkinter sends mouse events to widget when expanding it with double-click on the titlebar on Windows",
+      "url": "https://stackoverflow.com/questions/80019633/tkinter-sends-mouse-events-to-widget-when-expanding-it-with-double-click-on-the",
+      "summary": "",
+      "tags": [
+        "python",
+        "tkinter"
+      ],
+      "author": "monsterbacke",
+      "comments": 2,
+      "score": 3
+    },
+    {
+      "title": "How to safely filter a list of dictionaries with missing keys without raising a KeyError?",
+      "url": "https://stackoverflow.com/questions/80019636/how-to-safely-filter-a-list-of-dictionaries-with-missing-keys-without-raising-a",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "author": "Mehak Fatima",
+      "comments": 2,
+      "score": -5
+    },
+    {
+      "title": "How can I match each trade to the latest quote at or before its timestamp for the same stock?",
+      "url": "https://stackoverflow.com/questions/80019601/how-can-i-match-each-trade-to-the-latest-quote-at-or-before-its-timestamp-for-th",
+      "summary": "",
+      "tags": [
+        "sql",
+        "left-join",
+        "greatest-n-per-group",
+        "dolphindb"
+      ],
+      "author": "Lorne_S",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How can I prevent a Next.js service worker from caching authentication redirect responses?",
+      "url": "https://stackoverflow.com/questions/80019620/how-can-i-prevent-a-next-js-service-worker-from-caching-authentication-redirect",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "next.js",
+        "caching",
+        "progressive-web-apps"
+      ],
+      "author": "Elvis Bitolo",
+      "comments": 1,
+      "score": -1
+    },
+    {
+      "title": "How to Access sub array in QueryBuilder&#39;s where clause?",
+      "url": "https://stackoverflow.com/questions/80019669/how-to-access-sub-array-in-querybuilders-where-clause",
+      "summary": "",
+      "tags": [
+        "symfony",
+        "query-builder"
+      ],
+      "author": "IanBradfordCollege",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Open csv file with VBA macro",
+      "url": "https://stackoverflow.com/questions/80019653/open-csv-file-with-vba-macro",
+      "summary": "",
+      "tags": [
+        "excel",
+        "vba",
+        "csv"
+      ],
+      "author": "edwylin",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "deployment diagram for platform for learning programming",
+      "url": "https://stackoverflow.com/questions/80019675/deployment-diagram-for-platform-for-learning-programming",
+      "summary": "",
+      "tags": [
+        "deployment",
+        "uml",
+        "system-design",
+        "deployment-diagram"
+      ],
+      "author": "Versst",
+      "comments": 0,
+      "score": -12
+    },
+    {
+      "title": "Can Google Apps Script Automatically Delete Existing or Newly Created Google Drive Files?",
+      "url": "https://stackoverflow.com/questions/80019670/can-google-apps-script-automatically-delete-existing-or-newly-created-google-dri",
+      "summary": "",
+      "tags": [
+        "google-apps-script"
+      ],
+      "author": "Lohany",
+      "comments": 0,
+      "score": -5
+    }
+  ]
+}

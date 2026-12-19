@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:06:39.216699+00:00",
+  "source": "hackernews",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "评论数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "点赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summary": "",
+      "author": "charlieok",
+      "comments": 321,
+      "score": 847
+    },
+    {
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "summary": "",
+      "author": "bigwheels",
+      "comments": 414,
+      "score": 754
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "summary": "",
+      "author": "goatley",
+      "comments": 168,
+      "score": 505
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "",
+      "author": "ceejayoz",
+      "comments": 234,
+      "score": 459
+    },
+    {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "summary": "",
+      "author": "gsky",
+      "comments": 161,
+      "score": 450
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "summary": "",
+      "author": "jbrunclik",
+      "comments": 147,
+      "score": 432
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "",
+      "author": "giuliomagnifico",
+      "comments": 128,
+      "score": 362
+    },
+    {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "summary": "",
+      "author": "mobiuscog",
+      "comments": 200,
+      "score": 292
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "summary": "",
+      "author": "akka47",
+      "comments": 151,
+      "score": 280
+    },
+    {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "summary": "",
+      "author": "mikestew",
+      "comments": 58,
+      "score": 214
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "summary": "",
+      "author": "tedsanders",
+      "comments": 236,
+      "score": 210
+    },
+    {
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "summary": "",
+      "author": "frizlab",
+      "comments": 63,
+      "score": 191
+    },
+    {
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "summary": "",
+      "author": "benrutter",
+      "comments": 51,
+      "score": 185
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "summary": "",
+      "author": "vquemener",
+      "comments": 44,
+      "score": 180
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "summary": "",
+      "author": "testemailfordg2",
+      "comments": 53,
+      "score": 132
+    },
+    {
+      "title": "Understanding the VP ≠ VNP Proof",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "summary": "",
+      "author": "lowdanie",
+      "comments": 34,
+      "score": 131
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "summary": "",
+      "author": "wondersky",
+      "comments": 44,
+      "score": 107
+    },
+    {
+      "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
+      "url": "https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+      "summary": "",
+      "author": "OccamsMirror",
+      "comments": 123,
+      "score": 106
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "summary": "",
+      "author": "bartekrutkowski",
+      "comments": 61,
+      "score": 85
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "summary": "",
+      "author": "wondersky",
+      "comments": 13,
+      "score": 81
+    },
+    {
+      "title": "Plants That Live Off Fungi",
+      "url": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "summary": "",
+      "author": "speckx",
+      "comments": 4,
+      "score": 80
+    },
+    {
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+      "summary": "",
+      "author": "elo2000",
+      "comments": 34,
+      "score": 74
+    },
+    {
+      "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "",
+      "author": "odig",
+      "comments": 24,
+      "score": 71
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "summary": "",
+      "author": "wondersky",
+      "comments": 14,
+      "score": 38
+    },
+    {
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "summary": "",
+      "author": "nixass",
+      "comments": 12,
+      "score": 28
+    },
+    {
+      "title": "Zerostack Client SDK – the Unix-like library for building agents",
+      "url": "https://crates.io/crates/zerostack-client-sdk",
+      "summary": "",
+      "author": "gidellav",
+      "comments": 3,
+      "score": 26
+    },
+    {
+      "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+      "summary": "",
+      "author": "bookofjoe",
+      "comments": 7,
+      "score": 20
+    },
+    {
+      "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+      "url": "https://canaryfile.com",
+      "summary": "",
+      "author": "flood1980",
+      "comments": 4,
+      "score": 17
+    },
+    {
+      "title": "Ancient islanders ferried wallabies across the open sea",
+      "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+      "summary": "",
+      "author": "xqcgrek2",
+      "comments": 0,
+      "score": 15
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "summary": "",
+      "author": "LaurensBER",
+      "comments": 1,
+      "score": 3
+    }
+  ]
+}

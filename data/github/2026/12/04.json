@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T14:03:04.148386+00:00",
+  "source": "github",
+  "count": 10,
+  "columns": [
+    {
+      "name": "项目名",
+      "key": "repo",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "描述",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "语言",
+      "key": "language",
+      "type": "text",
+      "placement": "title"
+    },
+    {
+      "name": "总星数",
+      "key": "stars",
+      "type": "metric",
+      "icon": "Star"
+    },
+    {
+      "name": "今日星数",
+      "key": "today_stars",
+      "type": "metric",
+      "icon": "TrendingUp"
+    }
+  ],
+  "items": [
+    {
+      "title": "mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 339055,
+      "today_stars": 743
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "repo": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "summary": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 90897,
+      "today_stars": 47
+    },
+    {
+      "title": "thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 16803,
+      "today_stars": 222
+    },
+    {
+      "title": "andrewyng/openworker",
+      "repo": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "summary": "",
+      "language": "Python",
+      "stars": 20215,
+      "today_stars": 291
+    },
+    {
+      "title": "Universidade-Livre/ciencia-da-computacao",
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "summary": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "",
+      "stars": 21226,
+      "today_stars": 58
+    },
+    {
+      "title": "ravindu644/Droidspaces-OSS",
+      "repo": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "summary": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars": 2921,
+      "today_stars": 134
+    },
+    {
+      "title": "Infisical/infisical",
+      "repo": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 31135,
+      "today_stars": 102
+    },
+    {
+      "title": "cursor/plugins",
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 21536,
+      "today_stars": 279
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "summary": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars": 60471,
+      "today_stars": 156
+    },
+    {
+      "title": "TauricResearch/TradingAgents",
+      "repo": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "summary": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars": 124796,
+      "today_stars": 212
+    }
+  ]
+}

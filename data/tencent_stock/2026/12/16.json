@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T12:20:25.836316+00:00",
+  "source": "tencent_stock",
+  "count": 30,
+  "columns": [
+    {
+      "name": "股票名",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "涨跌幅",
+      "key": "change",
+      "type": "metric",
+      "directionToggle": true
+    },
+    {
+      "name": "最新价",
+      "key": "price",
+      "type": "text"
+    },
+    {
+      "name": "成交额",
+      "key": "volume",
+      "type": "metric"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "*ST田野",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920023&module=hs&type=hsj",
+      "summary": "",
+      "change": "27.91%",
+      "price": "0.55",
+      "volume": 1208
+    },
+    {
+      "title": "*ST动力",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300152&module=hs&type=hsj",
+      "summary": "",
+      "change": "20.51%",
+      "price": "0.94",
+      "volume": 7127
+    },
+    {
+      "title": "维宏股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300508&module=hs&type=hsj",
+      "summary": "",
+      "change": "20.00%",
+      "price": "54.96",
+      "volume": 106982
+    },
+    {
+      "title": "卡莱特",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301391&module=hs&type=hsj",
+      "summary": "",
+      "change": "19.99%",
+      "price": "72.86",
+      "volume": 117571
+    },
+    {
+      "title": "思特奇",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300608&module=hs&type=hsj",
+      "summary": "",
+      "change": "19.98%",
+      "price": "10.75",
+      "volume": 47457
+    },
+    {
+      "title": "豪声电子",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920701&module=hs&type=hsj",
+      "summary": "",
+      "change": "16.47%",
+      "price": "9.76",
+      "volume": 5901
+    },
+    {
+      "title": "金钟股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301133&module=hs&type=hsj",
+      "summary": "",
+      "change": "14.54%",
+      "price": "24.97",
+      "volume": 17362
+    },
+    {
+      "title": "鼎智科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920593&module=hs&type=hsj",
+      "summary": "",
+      "change": "12.93%",
+      "price": "18.6",
+      "volume": 31564
+    },
+    {
+      "title": "汉鑫科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920092&module=hs&type=hsj",
+      "summary": "",
+      "change": "12.78%",
+      "price": "39.7",
+      "volume": 29151
+    },
+    {
+      "title": "德马科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688360&module=hs&type=hsj",
+      "summary": "",
+      "change": "12.14%",
+      "price": "19.49",
+      "volume": 46426
+    },
+    {
+      "title": "源杰科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688498&module=hs&type=hsj",
+      "summary": "",
+      "change": "11.96%",
+      "price": "816.0",
+      "volume": 830617
+    },
+    {
+      "title": "矽电股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301629&module=hs&type=hsj",
+      "summary": "",
+      "change": "11.59%",
+      "price": "205.53",
+      "volume": 83949
+    },
+    {
+      "title": "猎奇智能",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301661&module=hs&type=hsj",
+      "summary": "",
+      "change": "11.42%",
+      "price": "556.0",
+      "volume": 221404
+    },
+    {
+      "title": "深圳瑞捷",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300977&module=hs&type=hsj",
+      "summary": "",
+      "change": "11.27%",
+      "price": "22.7",
+      "volume": 33952
+    },
+    {
+      "title": "国力电子",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688103&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.90%",
+      "price": "78.17",
+      "volume": 34543
+    },
+    {
+      "title": "兆龙互连",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300913&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.41%",
+      "price": "35.85",
+      "volume": 104478
+    },
+    {
+      "title": "华控赛格",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz000068&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.19%",
+      "price": "2.92",
+      "volume": 7265
+    },
+    {
+      "title": "迈信林",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688685&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.11%",
+      "price": "26.8",
+      "volume": 19793
+    },
+    {
+      "title": "二六三",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz002467&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.08%",
+      "price": "6.77",
+      "volume": 303421
+    },
+    {
+      "title": "金圆股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz000546&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.08%",
+      "price": "3.93",
+      "volume": 6871
+    },
+    {
+      "title": "首开股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh600376&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.07%",
+      "price": "3.17",
+      "volume": 15483
+    },
+    {
+      "title": "千里科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh601777&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.06%",
+      "price": "6.78",
+      "volume": 12105
+    },
+    {
+      "title": "青山纸业",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh600103&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.06%",
+      "price": "3.5",
+      "volume": 123270
+    },
+    {
+      "title": "智度股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz000676&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.05%",
+      "price": "6.79",
+      "volume": 61623
+    },
+    {
+      "title": "永杉锂业",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh603399&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.04%",
+      "price": "10.74",
+      "volume": 51823
+    },
+    {
+      "title": "森特股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh603098&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.04%",
+      "price": "11.95",
+      "volume": 15066
+    },
+    {
+      "title": "远程股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz002692&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.03%",
+      "price": "4.17",
+      "volume": 38993
+    },
+    {
+      "title": "双环传动",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz002472&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.01%",
+      "price": "49.78",
+      "volume": 404593
+    },
+    {
+      "title": "鸣志电器",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh603728&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.01%",
+      "price": "60.45",
+      "volume": 118571
+    },
+    {
+      "title": "璞源材料",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh603196&module=hs&type=hsj",
+      "summary": "",
+      "change": "10.01%",
+      "price": "15.39",
+      "volume": 12202
+    }
+  ]
+}
