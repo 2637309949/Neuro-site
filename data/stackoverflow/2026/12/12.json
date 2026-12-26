@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T15:33:37.325729+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Why would a JavaScript arrow function behave differently than a function declaration with respect to cross-origin requests?",
+      "url": "https://stackoverflow.com/questions/80022717/why-would-a-javascript-arrow-function-behave-differently-than-a-function-declara",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "google-chrome",
+        "fetch-api",
+        "cross-origin-read-blocking"
+      ],
+      "author": "Ray Butterworth",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Yahoo Finance API: Can&#39;t get pre-market data for new 23 hour trading",
+      "url": "https://stackoverflow.com/questions/80022712/yahoo-finance-api-cant-get-pre-market-data-for-new-23-hour-trading",
+      "summary": "",
+      "tags": [
+        "python",
+        "yahoo-finance",
+        "stockquotes"
+      ],
+      "author": "Hubert B",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "How to debug Coral USB Edge TPU: invoke() hangs at inference intervals of 1 second or longer?",
+      "url": "https://stackoverflow.com/questions/80022714/how-to-debug-coral-usb-edge-tpu-invoke-hangs-at-inference-intervals-of-1-seco",
+      "summary": "",
+      "tags": [
+        "embedded-linux",
+        "yocto",
+        "tensorflow-lite",
+        "libusb",
+        "google-coral"
+      ],
+      "author": "Valiollah Hekmati",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Webdriver Chrome error when i use the latest version of selenium 4.52.0 for scrabing a table from the wikipedia",
+      "url": "https://stackoverflow.com/questions/80022713/webdriver-chrome-error-when-i-use-the-latest-version-of-selenium-4-52-0-for-scra",
+      "summary": "",
+      "tags": [
+        "python",
+        "selenium-webdriver",
+        "web-scraping",
+        "selenium-chromedriver"
+      ],
+      "author": "Shehab Helmi",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "After the first element, other elements get put twice in the array (using fgets() and sscanf())",
+      "url": "https://stackoverflow.com/questions/80022702/after-the-first-element-other-elements-get-put-twice-in-the-array-using-fgets",
+      "summary": "",
+      "tags": [
+        "c",
+        "scanf",
+        "fgets"
+      ],
+      "author": "ANDREAS",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "PyQt6 QFileDialog is very laggy on linux",
+      "url": "https://stackoverflow.com/questions/80022696/pyqt6-qfiledialog-is-very-laggy-on-linux",
+      "summary": "",
+      "tags": [
+        "python",
+        "pyqt6",
+        "kde-plasma",
+        "python-3.11"
+      ],
+      "author": "Tomper",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How can I facilitate opt-in dependencies in my Node.js project?",
+      "url": "https://stackoverflow.com/questions/80022695/how-can-i-facilitate-opt-in-dependencies-in-my-node-js-project",
+      "summary": "",
+      "tags": [
+        "node.js",
+        "npm"
+      ],
+      "author": "Jonathan",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "How to calculate image breakpoint in CSS or JavaScript?",
+      "url": "https://stackoverflow.com/questions/80022671/how-to-calculate-image-breakpoint-in-css-or-javascript",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html",
+        "css",
+        "responsive-design"
+      ],
+      "author": "purpleyoshi",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "How do I run libreoffice on a 1366x768 display",
+      "url": "https://stackoverflow.com/questions/80022681/how-do-i-run-libreoffice-on-a-1366x768-display",
+      "summary": "",
+      "tags": [
+        "libreoffice"
+      ],
+      "author": "cup",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "How to properly implement interruptible waits and sleeps in an OS kernel?",
+      "url": "https://stackoverflow.com/questions/80022685/how-to-properly-implement-interruptible-waits-and-sleeps-in-an-os-kernel",
+      "summary": "",
+      "tags": [
+        "operating-system",
+        "scheduler",
+        "scheduling",
+        "osdev"
+      ],
+      "author": "Novice",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "firejail can&#39;t clone when run from PHP",
+      "url": "https://stackoverflow.com/questions/80022682/firejail-cant-clone-when-run-from-php",
+      "summary": "",
+      "tags": [
+        "php",
+        "linux"
+      ],
+      "author": "Peter Harrison",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Passing arguments through objects",
+      "url": "https://stackoverflow.com/questions/80022676/passing-arguments-through-objects",
+      "summary": "",
+      "tags": [
+        "python",
+        "oop"
+      ],
+      "author": "boop",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Flutter SDK fails to initialize on Windows 11 due to Windows Device Guard blocking Dart",
+      "url": "https://stackoverflow.com/questions/80022666/flutter-sdk-fails-to-initialize-on-windows-11-due-to-windows-device-guard-blocki",
+      "summary": "",
+      "tags": [
+        "flutter",
+        "dart",
+        "installation",
+        "sdk",
+        "windows-11"
+      ],
+      "author": "Sheran Buckman",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "How to download m3u8 but Missing Key-Pair-Id query parameter or cookie value",
+      "url": "https://stackoverflow.com/questions/80022667/how-to-download-m3u8-but-missing-key-pair-id-query-parameter-or-cookie-value",
+      "summary": "",
+      "tags": [
+        "m3u8"
+      ],
+      "author": "benalu berger",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Count consecutive values in a row, streak not broken by missing values",
+      "url": "https://stackoverflow.com/questions/80022608/count-consecutive-values-in-a-row-streak-not-broken-by-missing-values",
+      "summary": "",
+      "tags": [
+        "r",
+        "na"
+      ],
+      "author": "fiveAM",
+      "comments": 3,
+      "score": 6
+    },
+    {
+      "title": "How to design a flex/grid layout with aligned and content fitting columns?",
+      "url": "https://stackoverflow.com/questions/80022654/how-to-design-a-flex-grid-layout-with-aligned-and-content-fitting-columns",
+      "summary": "",
+      "tags": [
+        "html",
+        "css",
+        "flexbox",
+        "css-grid"
+      ],
+      "author": "scrappy3",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "Remove - only within captured group of complete ISBN 10 or 13",
+      "url": "https://stackoverflow.com/questions/80022646/remove-only-within-captured-group-of-complete-isbn-10-or-13",
+      "summary": "",
+      "tags": [
+        "regex",
+        "perl",
+        "isbn"
+      ],
+      "author": "iembry",
+      "comments": 2,
+      "score": 0
+    },
+    {
+      "title": "How to code my recreation of Conway&#39;s Game of Life in LIBGDX to check its neighbours and apply the rules?",
+      "url": "https://stackoverflow.com/questions/80022645/how-to-code-my-recreation-of-conways-game-of-life-in-libgdx-to-check-its-neighb",
+      "summary": "",
+      "tags": [
+        "java",
+        "arrays",
+        "libgdx",
+        "conways-game-of-life"
+      ],
+      "author": "top stair",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "How to check if the nth row of pixels in a Picture is transparent?",
+      "url": "https://stackoverflow.com/questions/80022607/how-to-check-if-the-nth-row-of-pixels-in-a-picture-is-transparent",
+      "summary": "",
+      "tags": [
+        "haskell",
+        "bitmap",
+        "rendering",
+        "gloss",
+        "juicy-pixels"
+      ],
+      "author": "Salvador Ara&#250;jo",
+      "comments": 3,
+      "score": 4
+    },
+    {
+      "title": "How to use 2d arrays to draw shapes in libgdx?",
+      "url": "https://stackoverflow.com/questions/80022621/how-to-use-2d-arrays-to-draw-shapes-in-libgdx",
+      "summary": "",
+      "tags": [
+        "java",
+        "arrays",
+        "libgdx"
+      ],
+      "author": "top stair",
+      "comments": 1,
+      "score": -5
+    },
+    {
+      "title": "What are the difference between wcstok and wcscspn for scanning a sentence in C?",
+      "url": "https://stackoverflow.com/questions/80022405/what-are-the-difference-between-wcstok-and-wcscspn-for-scanning-a-sentence-in-c",
+      "summary": "",
+      "tags": [
+        "c",
+        "c-strings"
+      ],
+      "author": "fawf",
+      "comments": 2,
+      "score": 7
+    },
+    {
+      "title": "UK VISA RULES 2027 January Implementation",
+      "url": "https://stackoverflow.com/questions/80022639/uk-visa-rules-2027-january-implementation",
+      "summary": "",
+      "tags": [
+        "advice"
+      ],
+      "author": "Tarunreddy Kavadi",
+      "comments": 0,
+      "score": -10
+    },
+    {
+      "title": "Deleting the literal gateway.* route also removes sibling routes",
+      "url": "https://stackoverflow.com/questions/80022642/deleting-the-literal-gateway-route-also-removes-sibling-routes",
+      "summary": "",
+      "tags": [
+        "apache-iotdb",
+        "tablemodel"
+      ],
+      "author": "Simon",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Windows Ribbon Framework (IUIFramework): combo box ItemsSource collection rejected with E_NOINTERFACE",
+      "url": "https://stackoverflow.com/questions/80022571/windows-ribbon-framework-iuiframework-combo-box-itemssource-collection-reject",
+      "summary": "",
+      "tags": [
+        "c++",
+        "windows"
+      ],
+      "author": "cschadl",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "How to feed PDF parsed JSON files to langchain document loaders?",
+      "url": "https://stackoverflow.com/questions/80022542/how-to-feed-pdf-parsed-json-files-to-langchain-document-loaders",
+      "summary": "",
+      "tags": [
+        "python",
+        "langchain"
+      ],
+      "author": "Shoaib Sadiq",
+      "comments": 1,
+      "score": -4
+    },
+    {
+      "title": "Pandas caching issue?",
+      "url": "https://stackoverflow.com/questions/80022540/pandas-caching-issue",
+      "summary": "",
+      "tags": [
+        "python",
+        "pandas",
+        "matplotlib",
+        "memory-leaks"
+      ],
+      "author": "DrBwts",
+      "comments": 2,
+      "score": 1
+    },
+    {
+      "title": "Installing petsc4py in a python environment hangs at Installing Backend Dependencies",
+      "url": "https://stackoverflow.com/questions/80022486/installing-petsc4py-in-a-python-environment-hangs-at-installing-backend-dependen",
+      "summary": "",
+      "tags": [
+        "python",
+        "pip"
+      ],
+      "author": "Marissa",
+      "comments": 2,
+      "score": 2
+    },
+    {
+      "title": "Percentage Calculator",
+      "url": "https://stackoverflow.com/questions/80022617/percentage-calculator",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "calculator",
+        "percentage"
+      ],
+      "author": "NZCubing",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "Array struct member that has a length defined by another struct member?",
+      "url": "https://stackoverflow.com/questions/80022505/array-struct-member-that-has-a-length-defined-by-another-struct-member",
+      "summary": "",
+      "tags": [
+        "c",
+        "assembly",
+        "struct",
+        "6502"
+      ],
+      "author": "Markix",
+      "comments": 3,
+      "score": 4
+    },
+    {
+      "title": "How to break down repeated if statements",
+      "url": "https://stackoverflow.com/questions/80022473/how-to-break-down-repeated-if-statements",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "c#",
+        "if-statement"
+      ],
+      "author": "abby",
+      "comments": 3,
+      "score": -3
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:32:01.805562+00:00",
+  "source": "github",
+  "count": 17,
+  "columns": [
+    {
+      "name": "项目名",
+      "key": "repo",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "描述",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "语言",
+      "key": "language",
+      "type": "text",
+      "placement": "title"
+    },
+    {
+      "name": "总星数",
+      "key": "stars",
+      "type": "metric",
+      "icon": "Star"
+    },
+    {
+      "name": "今日星数",
+      "key": "today_stars",
+      "type": "metric",
+      "icon": "TrendingUp"
+    }
+  ],
+  "items": [
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars": 53752,
+      "today_stars": 753
+    },
+    {
+      "title": "Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars": 9473,
+      "today_stars": 1926
+    },
+    {
+      "title": "google/GNM",
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars": 7304,
+      "today_stars": 1839
+    },
+    {
+      "title": "openhackai/OpenHack",
+      "repo": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "summary": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars": 4398,
+      "today_stars": 1134
+    },
+    {
+      "title": "debpalash/VoiceStudio",
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars": 133629,
+      "today_stars": 1640
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 12794,
+      "today_stars": 793
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "repo": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "stars": 41946,
+      "today_stars": 311
+    },
+    {
+      "title": "NVIDIA/garak",
+      "repo": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "summary": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 12121,
+      "today_stars": 678
+    },
+    {
+      "title": "scenario-labs/skills",
+      "repo": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "summary": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "stars": 5861,
+      "today_stars": 115
+    },
+    {
+      "title": "affaan-m/ECC",
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "stars": 326463,
+      "today_stars": 616
+    },
+    {
+      "title": "1jehuang/jcode",
+      "repo": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars": 23545,
+      "today_stars": 442
+    },
+    {
+      "title": "HuskerMinion/techo5",
+      "repo": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "summary": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "stars": 1834,
+      "today_stars": 159
+    },
+    {
+      "title": "HiveForensics-AI/knolo-core",
+      "repo": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars": 1275,
+      "today_stars": 471
+    },
+    {
+      "title": "anomalyco/rune",
+      "repo": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "summary": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars": 13715,
+      "today_stars": 221
+    },
+    {
+      "title": "deepseek-ai/3FS",
+      "repo": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars": 11811,
+      "today_stars": 396
+    },
+    {
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars": 78373,
+      "today_stars": 137
+    },
+    {
+      "title": "MengTo/Skills",
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 12710,
+      "today_stars": 505
+    }
+  ]
+}

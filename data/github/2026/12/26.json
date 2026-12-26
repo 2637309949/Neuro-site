@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:41:59.166027+00:00",
+  "source": "github",
+  "count": 14,
+  "columns": [
+    {
+      "name": "项目名",
+      "key": "repo",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "描述",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "语言",
+      "key": "language",
+      "type": "text",
+      "placement": "title"
+    },
+    {
+      "name": "总星数",
+      "key": "stars",
+      "type": "metric",
+      "icon": "Star"
+    },
+    {
+      "name": "今日星数",
+      "key": "today_stars",
+      "type": "metric",
+      "icon": "TrendingUp"
+    }
+  ],
+  "items": [
+    {
+      "title": "Thysrael/Horizon",
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 19094,
+      "today_stars": 1295
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars": 7814,
+      "today_stars": 519
+    },
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 172569,
+      "today_stars": 1280
+    },
+    {
+      "title": "google/or-tools",
+      "repo": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "summary": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars": 15098,
+      "today_stars": 127
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 12382,
+      "today_stars": 1377
+    },
+    {
+      "title": "anthropics/claude-code-action",
+      "repo": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "summary": "",
+      "language": "TypeScript",
+      "stars": 10908,
+      "today_stars": 251
+    },
+    {
+      "title": "thesysdev/openui",
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "summary": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 26512,
+      "today_stars": 910
+    },
+    {
+      "title": "alibaba/open-code-review",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 61658,
+      "today_stars": 437
+    },
+    {
+      "title": "google-gemini/demolab",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 10612,
+      "today_stars": 736
+    },
+    {
+      "title": "future-agi/future-agi",
+      "repo": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "language": "Python",
+      "stars": 6258,
+      "today_stars": 1180
+    },
+    {
+      "title": "sergebulaev/linkedin-skills",
+      "repo": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "summary": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars": 7029,
+      "today_stars": 33
+    },
+    {
+      "title": "meta/astryx",
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "summary": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars": 37699,
+      "today_stars": 230
+    },
+    {
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "summary": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "stars": 6188,
+      "today_stars": 1526
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars": 85976,
+      "today_stars": 51
+    }
+  ]
+}

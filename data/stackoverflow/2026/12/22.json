@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:30:40.203315+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "How can I rebuild an outdated website using modern web technologies?",
+      "url": "https://stackoverflow.com/questions/80024182/how-can-i-rebuild-an-outdated-website-using-modern-web-technologies",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "php",
+        "html",
+        "css",
+        "laravel-5"
+      ],
+      "author": "Monty sharma",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Best approach to prevent duplicate inserts in SQL Server during concurrent executions – Direct INSERT vs Stored Procedure?",
+      "url": "https://stackoverflow.com/questions/80024185/best-approach-to-prevent-duplicate-inserts-in-sql-server-during-concurrent-execu",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "sql-server",
+        "concurrency",
+        "transactions",
+        "locking"
+      ],
+      "author": "AlbertAlex",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How to define a GitHub agent workflow that pauses midway for a human comment?",
+      "url": "https://stackoverflow.com/questions/80024180/how-to-define-a-github-agent-workflow-that-pauses-midway-for-a-human-comment",
+      "summary": "",
+      "tags": [
+        "github-actions",
+        "agent"
+      ],
+      "author": "bguiz",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "Why is my maven project failing to find the ant project when it builds the javadoc?",
+      "url": "https://stackoverflow.com/questions/80024173/why-is-my-maven-project-failing-to-find-the-ant-project-when-it-builds-the-javad",
+      "summary": "",
+      "tags": [
+        "java",
+        "maven",
+        "javadoc"
+      ],
+      "author": "kitfox",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "What does mean &quot;18&quot; in &quot;i18n&quot; and &quot;10&quot; in &quot;l10n&quot;?",
+      "url": "https://stackoverflow.com/questions/80024177/what-does-mean-18-in-i18n-and-10-in-l10n",
+      "summary": "",
+      "tags": [
+        "localization",
+        "internationalization"
+      ],
+      "author": "Nicolas Bancillon",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How to resolve Mbed TLS linker errors when implementing cryptographic functions in Zephyr RTOS?",
+      "url": "https://stackoverflow.com/questions/80024176/how-to-resolve-mbed-tls-linker-errors-when-implementing-cryptographic-functions",
+      "summary": "",
+      "tags": [
+        "embedded",
+        "embedded-linux",
+        "zephyr-rtos"
+      ],
+      "author": "innovativedesignproducts",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "How to use HTML Canvas / Base64 string in meta tags / embed?",
+      "url": "https://stackoverflow.com/questions/80024178/how-to-use-html-canvas-base64-string-in-meta-tags-embed",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html5-canvas",
+        "base64",
+        "html-meta",
+        "ctx"
+      ],
+      "author": "itscolonc",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "PolarDB for MySQL: EMBEDDING() fails with &quot;empty dashscope sk&quot; — how to configure loose_dashscope_sk?",
+      "url": "https://stackoverflow.com/questions/80024170/polardb-for-mysql-embedding-fails-with-empty-dashscope-sk-how-to-configur",
+      "summary": "",
+      "tags": [
+        "mysql",
+        "polardb"
+      ],
+      "author": "余南龙",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Can PolarDB binlogs be integrated with Flink?",
+      "url": "https://stackoverflow.com/questions/80024168/can-polardb-binlogs-be-integrated-with-flink",
+      "summary": "",
+      "tags": [
+        "apache-flink",
+        "change-data-capture",
+        "polardb",
+        "binlog"
+      ],
+      "author": "Leviathan",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "SQL Server trigger produces different audit results after migrating MySQL row-level triggers",
+      "url": "https://stackoverflow.com/questions/80024161/sql-server-trigger-produces-different-audit-results-after-migrating-mysql-row-le",
+      "summary": "",
+      "tags": [
+        "mysql",
+        "sql-server-2022"
+      ],
+      "author": "Dare",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "How to append 2 half blocks with different color with crossterm",
+      "url": "https://stackoverflow.com/questions/80024163/how-to-append-2-half-blocks-with-different-color-with-crossterm",
+      "summary": "",
+      "tags": [
+        "rust",
+        "crossterm"
+      ],
+      "author": "Sak G",
+      "comments": 1,
+      "score": -1
+    },
+    {
+      "title": "Rex | How to focus a new session created progromatically",
+      "url": "https://stackoverflow.com/questions/80024162/rex-how-to-focus-a-new-session-created-progromatically",
+      "summary": "",
+      "tags": [
+        "lua",
+        "rex"
+      ],
+      "author": "Riza Khan",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "0.0.0.0 or Tailscale/LAN?",
+      "url": "https://stackoverflow.com/questions/80024155/0-0-0-0-or-tailscale-lan",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "server",
+        "lan",
+        "tailscale"
+      ],
+      "author": "senpaih",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "yfinance is inconsistent with (yesterday&#39;s) OHLC data",
+      "url": "https://stackoverflow.com/questions/80024149/yfinance-is-inconsistent-with-yesterdays-ohlc-data",
+      "summary": "",
+      "tags": [
+        "python",
+        "yfinance"
+      ],
+      "author": "UnremarkableUnicorn",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Request counts over ten-minute windows stepped by one minute",
+      "url": "https://stackoverflow.com/questions/80024148/request-counts-over-ten-minute-windows-stepped-by-one-minute",
+      "summary": "",
+      "tags": [
+        "group-by",
+        "rolling-computation",
+        "dolphindb"
+      ],
+      "author": "Claire",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Monitored Memory Associated with GPU Retains Stale Value",
+      "url": "https://stackoverflow.com/questions/80024142/monitored-memory-associated-with-gpu-retains-stale-value",
+      "summary": "",
+      "tags": [
+        "advice",
+        "linux",
+        "cuda",
+        "opencl",
+        "mmap"
+      ],
+      "author": "Jonathan Decker",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Why am I getting `401 Invalid OAuth access token. null` after setting up Claude with an apiKeyHelper that talks to the keychain?",
+      "url": "https://stackoverflow.com/questions/80024136/why-am-i-getting-401-invalid-oauth-access-token-null-after-setting-up-claude",
+      "summary": "",
+      "tags": [
+        "keychain",
+        "claude"
+      ],
+      "author": "Brad Turek",
+      "comments": 2,
+      "score": -1
+    },
+    {
+      "title": "I forget HOW to code - can anyone help me?",
+      "url": "https://stackoverflow.com/questions/80024132/i-forget-how-to-code-can-anyone-help-me",
+      "summary": "",
+      "tags": [
+        "advice"
+      ],
+      "author": "Mohamed Atef",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "Does Visual Studio have a XAML escaper?",
+      "url": "https://stackoverflow.com/questions/80024125/does-visual-studio-have-a-xaml-escaper",
+      "summary": "",
+      "tags": [
+        "c#",
+        "wpf",
+        "visual-studio",
+        "xaml",
+        "visual-studio-2026"
+      ],
+      "author": "ispiro",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "How to request Google Home Developer Console registration/access while it is &quot;not yet available for registration&quot;?",
+      "url": "https://stackoverflow.com/questions/80024131/how-to-request-google-home-developer-console-registration-access-while-it-is-no",
+      "summary": "",
+      "tags": [
+        "android",
+        "google-smart-home"
+      ],
+      "author": "Олекса",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "How to load reCAPTCHA script only after form focus in WordPress?",
+      "url": "https://stackoverflow.com/questions/80024044/how-to-load-recaptcha-script-only-after-form-focus-in-wordpress",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "wordpress",
+        "recaptcha",
+        "elementor",
+        "litespeed"
+      ],
+      "author": "zoryian Cole",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "Recommendation for best way to use GitHub Copilot to generate code documentation for a .NET codebase",
+      "url": "https://stackoverflow.com/questions/80024090/recommendation-for-best-way-to-use-github-copilot-to-generate-code-documentation",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "c#",
+        "github-copilot"
+      ],
+      "author": "Vishwanath Washimkar",
+      "comments": 0,
+      "score": -11
+    },
+    {
+      "title": "How to add drag behavior on a scrollPane on JavaFX",
+      "url": "https://stackoverflow.com/questions/80024106/how-to-add-drag-behavior-on-a-scrollpane-on-javafx",
+      "summary": "",
+      "tags": [
+        "java",
+        "javafx",
+        "scrollpane"
+      ],
+      "author": "Herv&#233; Girod",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How to work around Delphi 13 Smart Codeinsight Claude configuration bug that prevents using any Sonnet model newer than 4-6?",
+      "url": "https://stackoverflow.com/questions/80024119/how-to-work-around-delphi-13-smart-codeinsight-claude-configuration-bug-that-pre",
+      "summary": "",
+      "tags": [
+        "delphi",
+        "claude"
+      ],
+      "author": "Terry Peterson",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "PostgreSQL pagination returns inconsistent pages when ORDER BY column has duplicate values",
+      "url": "https://stackoverflow.com/questions/80024023/postgresql-pagination-returns-inconsistent-pages-when-order-by-column-has-duplic",
+      "summary": "",
+      "tags": [
+        "postgresql"
+      ],
+      "author": "Dare",
+      "comments": 4,
+      "score": 2
+    },
+    {
+      "title": "add a string in for loop beside each child",
+      "url": "https://stackoverflow.com/questions/80024111/add-a-string-in-for-loop-beside-each-child",
+      "summary": "",
+      "tags": [
+        "python"
+      ],
+      "author": "Biyan Dear Maulana",
+      "comments": 1,
+      "score": -7
+    },
+    {
+      "title": "Transferring Data from Java to Python for Training ML Model",
+      "url": "https://stackoverflow.com/questions/80024037/transferring-data-from-java-to-python-for-training-ml-model",
+      "summary": "",
+      "tags": [
+        "python",
+        "java",
+        "parquet"
+      ],
+      "author": "ASWIN",
+      "comments": 0,
+      "score": -10
+    },
+    {
+      "title": "Compute a five-minute baseline before each alarm",
+      "url": "https://stackoverflow.com/questions/80024024/compute-a-five-minute-baseline-before-each-alarm",
+      "summary": "",
+      "tags": [
+        "join",
+        "dolphindb"
+      ],
+      "author": "Noah",
+      "comments": 1,
+      "score": -1
+    },
+    {
+      "title": "Simple property binding in a for loop",
+      "url": "https://stackoverflow.com/questions/80024091/simple-property-binding-in-a-for-loop",
+      "summary": "",
+      "tags": [
+        "angular"
+      ],
+      "author": "Paweł Nowakowski",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "There is an application for Linux and Windows called Audacious , its fast and very lightweight , how can i port it to Android",
+      "url": "https://stackoverflow.com/questions/80024086/there-is-an-application-for-linux-and-windows-called-audacious-its-fast-and-ve",
+      "summary": "",
+      "tags": [
+        "linux"
+      ],
+      "author": "Krishna Malpotra",
+      "comments": 0,
+      "score": -13
+    }
+  ]
+}

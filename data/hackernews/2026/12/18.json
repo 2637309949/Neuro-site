@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T15:45:57.375573+00:00",
+  "source": "hackernews",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "评论数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "点赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "summary": "",
+      "author": "todsacerdoti",
+      "comments": 538,
+      "score": 1894
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "",
+      "author": "laurex",
+      "comments": 446,
+      "score": 1580
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "",
+      "author": "terramex",
+      "comments": 368,
+      "score": 1535
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "",
+      "author": "wondersky",
+      "comments": 576,
+      "score": 989
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "",
+      "author": "dvrp",
+      "comments": 305,
+      "score": 822
+    },
+    {
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "summary": "",
+      "author": "pengly",
+      "comments": 382,
+      "score": 689
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "summary": "",
+      "author": "so-cal-schemer",
+      "comments": 229,
+      "score": 642
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "summary": "",
+      "author": "acossta",
+      "comments": 384,
+      "score": 641
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "",
+      "author": "mkmk",
+      "comments": 254,
+      "score": 532
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "summary": "",
+      "author": "goodburb",
+      "comments": 132,
+      "score": 449
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "summary": "",
+      "author": "toomuchtodo",
+      "comments": 63,
+      "score": 444
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "summary": "",
+      "author": "mahmoudimus",
+      "comments": 133,
+      "score": 430
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "summary": "",
+      "author": "nreece",
+      "comments": 165,
+      "score": 402
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "summary": "",
+      "author": "illo",
+      "comments": 94,
+      "score": 321
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "summary": "",
+      "author": "ratio53",
+      "comments": 232,
+      "score": 318
+    },
+    {
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "summary": "",
+      "author": "Philpax",
+      "comments": 224,
+      "score": 278
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "",
+      "author": "matt_d",
+      "comments": 112,
+      "score": 270
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "summary": "",
+      "author": "bigwhite",
+      "comments": 94,
+      "score": 207
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "summary": "",
+      "author": "meixg",
+      "comments": 77,
+      "score": 194
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "summary": "",
+      "author": "matt_d",
+      "comments": 47,
+      "score": 163
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "summary": "",
+      "author": "sirobg",
+      "comments": 76,
+      "score": 150
+    },
+    {
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "summary": "",
+      "author": "LucidLynx",
+      "comments": 28,
+      "score": 120
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "url": "https://www.gr.inc/releases/relic",
+      "summary": "",
+      "author": "Philpax",
+      "comments": 40,
+      "score": 110
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "summary": "",
+      "author": "chalmovsky",
+      "comments": 14,
+      "score": 78
+    },
+    {
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "summary": "",
+      "author": "antononcube",
+      "comments": 4,
+      "score": 31
+    },
+    {
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "url": "https://jessewaites.com/blog/post/robert-johnson",
+      "summary": "",
+      "author": "piratebroadcast",
+      "comments": 6,
+      "score": 22
+    },
+    {
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/",
+      "summary": "",
+      "author": "NaOH",
+      "comments": 4,
+      "score": 20
+    },
+    {
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy",
+      "summary": "",
+      "author": "preethamrangu",
+      "comments": 0,
+      "score": 18
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "summary": "",
+      "author": "Y-bar",
+      "comments": 2,
+      "score": 14
+    },
+    {
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "summary": "",
+      "author": "louis_w_gk",
+      "comments": 0,
+      "score": 0
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T15:15:12.212942+00:00",
+  "source": "hackernews",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "评论数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "点赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "",
+      "author": "fauigerzigerk",
+      "comments": 884,
+      "score": 2664
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "",
+      "author": "f6v",
+      "comments": 497,
+      "score": 1650
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "",
+      "author": "lukasschwab",
+      "comments": 399,
+      "score": 880
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "summary": "",
+      "author": "ashbreaker",
+      "comments": 259,
+      "score": 534
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "summary": "",
+      "author": "mwcampbell",
+      "comments": 54,
+      "score": 437
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "summary": "",
+      "author": "taubek",
+      "comments": 378,
+      "score": 423
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "summary": "",
+      "author": "thunderbong",
+      "comments": 206,
+      "score": 389
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "summary": "",
+      "author": "cookmeplox",
+      "comments": 110,
+      "score": 327
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "",
+      "author": "aghuang",
+      "comments": 252,
+      "score": 321
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "",
+      "author": "colinmcd",
+      "comments": 84,
+      "score": 318
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "summary": "",
+      "author": "ferfumarma",
+      "comments": 139,
+      "score": 249
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "",
+      "author": "johndamaia",
+      "comments": 91,
+      "score": 177
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "summary": "",
+      "author": "vrganj",
+      "comments": 81,
+      "score": 156
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "summary": "",
+      "author": "cauliflower99",
+      "comments": 55,
+      "score": 136
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "summary": "",
+      "author": "coderion",
+      "comments": 43,
+      "score": 126
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "summary": "",
+      "author": "Rochus",
+      "comments": 12,
+      "score": 114
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "summary": "",
+      "author": "jordanf",
+      "comments": 26,
+      "score": 103
+    },
+    {
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "summary": "",
+      "author": "zdw",
+      "comments": 23,
+      "score": 83
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "summary": "",
+      "author": "qwertox",
+      "comments": 4,
+      "score": 82
+    },
+    {
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "summary": "",
+      "author": "asadm",
+      "comments": 17,
+      "score": 78
+    },
+    {
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "summary": "",
+      "author": "ibobev",
+      "comments": 7,
+      "score": 48
+    },
+    {
+      "title": "Great Stalacpipe Organ",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "summary": "",
+      "author": "maxweylandt",
+      "comments": 7,
+      "score": 45
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "summary": "",
+      "author": "iamank",
+      "comments": 11,
+      "score": 31
+    },
+    {
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "summary": "",
+      "author": "moyer",
+      "comments": 1,
+      "score": 27
+    },
+    {
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "summary": "",
+      "author": "Mahdiii",
+      "comments": 24,
+      "score": 17
+    },
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "summary": "",
+      "author": "bookofjoe",
+      "comments": 2,
+      "score": 10
+    },
+    {
+      "title": "Announcing: Login with Bridgy",
+      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+      "summary": "",
+      "author": "charlieok",
+      "comments": 1,
+      "score": 7
+    },
+    {
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "summary": "",
+      "author": "JiachengMiao25",
+      "comments": 0,
+      "score": 7
+    },
+    {
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "summary": "",
+      "author": "unknownboard",
+      "comments": 0,
+      "score": 7
+    },
+    {
+      "title": "You Can Tell",
+      "url": "https://asciipr0n.com/bonnie/art.html",
+      "summary": "",
+      "author": "ndr",
+      "comments": 0,
+      "score": 3
+    }
+  ]
+}
