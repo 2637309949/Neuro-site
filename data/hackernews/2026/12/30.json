@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:53:30.174724+00:00",
+  "source": "hackernews",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "评论数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "点赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "",
+      "author": "acossta",
+      "comments": 823,
+      "score": 1633
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "",
+      "author": "MrFinch",
+      "comments": 426,
+      "score": 1040
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "summary": "",
+      "author": "plurby",
+      "comments": 291,
+      "score": 677
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "",
+      "author": "ex-aws-dude",
+      "comments": 358,
+      "score": 514
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "summary": "",
+      "author": "CostasSarantino",
+      "comments": 132,
+      "score": 508
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "summary": "",
+      "author": "chungusman",
+      "comments": 348,
+      "score": 497
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "summary": "",
+      "author": "giuliomagnifico",
+      "comments": 34,
+      "score": 282
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "summary": "",
+      "author": "freelaptops",
+      "comments": 33,
+      "score": 264
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "summary": "",
+      "author": "fireflysentinel",
+      "comments": 109,
+      "score": 247
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "",
+      "author": "notfried",
+      "comments": 24,
+      "score": 245
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "summary": "",
+      "author": "theanonymousone",
+      "comments": 133,
+      "score": 236
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "summary": "",
+      "author": "agusnicco",
+      "comments": 37,
+      "score": 225
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "summary": "",
+      "author": "layer8",
+      "comments": 100,
+      "score": 199
+    },
+    {
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "summary": "",
+      "author": "ykgoon",
+      "comments": 194,
+      "score": 183
+    },
+    {
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "summary": "",
+      "author": "usdogu",
+      "comments": 62,
+      "score": 172
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "summary": "",
+      "author": "JohnLeitch",
+      "comments": 77,
+      "score": 158
+    },
+    {
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "summary": "",
+      "author": "BoppreH",
+      "comments": 74,
+      "score": 153
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "summary": "",
+      "author": "titusblair",
+      "comments": 24,
+      "score": 134
+    },
+    {
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/",
+      "summary": "",
+      "author": "LelouBil",
+      "comments": 23,
+      "score": 121
+    },
+    {
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "summary": "",
+      "author": "imshuhao",
+      "comments": 49,
+      "score": 114
+    },
+    {
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "summary": "",
+      "author": "marklit",
+      "comments": 53,
+      "score": 109
+    },
+    {
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "summary": "",
+      "author": "882542F3884314B",
+      "comments": 149,
+      "score": 102
+    },
+    {
+      "title": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "summary": "",
+      "author": "behnamoh",
+      "comments": 13,
+      "score": 102
+    },
+    {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "summary": "",
+      "author": "champike",
+      "comments": 12,
+      "score": 101
+    },
+    {
+      "title": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "summary": "",
+      "author": "crowdhailer",
+      "comments": 14,
+      "score": 56
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "",
+      "author": "piyh",
+      "comments": 5,
+      "score": 34
+    },
+    {
+      "title": "An image diffusion model inside a font",
+      "url": "https://glyphs.maxbridgland.com/",
+      "summary": "",
+      "author": "mortenjorck",
+      "comments": 3,
+      "score": 24
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "summary": "",
+      "author": "amarlearning",
+      "comments": 6,
+      "score": 13
+    },
+    {
+      "title": "The Usefulness of Useless Knowledge",
+      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+      "summary": "",
+      "author": "ferryth",
+      "comments": 3,
+      "score": 13
+    },
+    {
+      "title": "Hash Algorithm Collision Vulnerabilities on Real-World Files",
+      "url": "https://altchan.org/hh/71",
+      "summary": "",
+      "author": "Bender",
+      "comments": 3,
+      "score": 10
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:46:59.698507+00:00",
+  "source": "tencent_stock",
+  "count": 30,
+  "columns": [
+    {
+      "name": "股票名",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "涨跌幅",
+      "key": "change",
+      "type": "metric",
+      "directionToggle": true
+    },
+    {
+      "name": "最新价",
+      "key": "price",
+      "type": "text"
+    },
+    {
+      "name": "成交额",
+      "key": "volume",
+      "type": "metric"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "C傲拓",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688845&module=hs&type=hsj",
+      "summary": "",
+      "change": "-21.55%",
+      "price": "55.5",
+      "volume": 81110
+    },
+    {
+      "title": "华锐精密",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688059&module=hs&type=hsj",
+      "summary": "",
+      "change": "-20.00%",
+      "price": "72.44",
+      "volume": 68016
+    },
+    {
+      "title": "联合化学",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301209&module=hs&type=hsj",
+      "summary": "",
+      "change": "-19.30%",
+      "price": "48.59",
+      "volume": 90646
+    },
+    {
+      "title": "茂莱光学",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688502&module=hs&type=hsj",
+      "summary": "",
+      "change": "-18.96%",
+      "price": "453.0",
+      "volume": 214707
+    },
+    {
+      "title": "国盾量子",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688027&module=hs&type=hsj",
+      "summary": "",
+      "change": "-17.06%",
+      "price": "361.2",
+      "volume": 264589
+    },
+    {
+      "title": "菲沃泰",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688371&module=hs&type=hsj",
+      "summary": "",
+      "change": "-16.78%",
+      "price": "19.39",
+      "volume": 37679
+    },
+    {
+      "title": "国仪公司-U",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688828&module=hs&type=hsj",
+      "summary": "",
+      "change": "-16.22%",
+      "price": "63.26",
+      "volume": 38781
+    },
+    {
+      "title": "领湃科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300530&module=hs&type=hsj",
+      "summary": "",
+      "change": "-15.52%",
+      "price": "19.1",
+      "volume": 29354
+    },
+    {
+      "title": "宜通世纪",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300310&module=hs&type=hsj",
+      "summary": "",
+      "change": "-15.34%",
+      "price": "4.25",
+      "volume": 58367
+    },
+    {
+      "title": "阿为特",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920693&module=hs&type=hsj",
+      "summary": "",
+      "change": "-15.29%",
+      "price": "20.5",
+      "volume": 6336
+    },
+    {
+      "title": "*ST赛为",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300044&module=hs&type=hsj",
+      "summary": "",
+      "change": "-15.24%",
+      "price": "1.39",
+      "volume": 23071
+    },
+    {
+      "title": "波长光电",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301421&module=hs&type=hsj",
+      "summary": "",
+      "change": "-14.95%",
+      "price": "85.87",
+      "volume": 109594
+    },
+    {
+      "title": "ST科蓝",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300663&module=hs&type=hsj",
+      "summary": "",
+      "change": "-13.96%",
+      "price": "4.56",
+      "volume": 39344
+    },
+    {
+      "title": "富士达",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920640&module=hs&type=hsj",
+      "summary": "",
+      "change": "-13.57%",
+      "price": "22.1",
+      "volume": 29823
+    },
+    {
+      "title": "普源精电",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688337&module=hs&type=hsj",
+      "summary": "",
+      "change": "-13.51%",
+      "price": "33.86",
+      "volume": 31738
+    },
+    {
+      "title": "频准激光",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688826&module=hs&type=hsj",
+      "summary": "",
+      "change": "-13.27%",
+      "price": "562.0",
+      "volume": 110782
+    },
+    {
+      "title": "雄塑科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300599&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.99%",
+      "price": "10.11",
+      "volume": 16511
+    },
+    {
+      "title": "奥精医疗",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688613&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.87%",
+      "price": "5.82",
+      "volume": 9555
+    },
+    {
+      "title": "汇成真空",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301392&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.84%",
+      "price": "122.77",
+      "volume": 82255
+    },
+    {
+      "title": "捷众科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjbj920690&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.71%",
+      "price": "18.33",
+      "volume": 10186
+    },
+    {
+      "title": "联盛化学",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301212&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.59%",
+      "price": "18.61",
+      "volume": 12215
+    },
+    {
+      "title": "善水科技",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301190&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.57%",
+      "price": "26.43",
+      "volume": 55759
+    },
+    {
+      "title": "怡达股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz300721&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.47%",
+      "price": "19.86",
+      "volume": 53963
+    },
+    {
+      "title": "福光股份",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688010&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.12%",
+      "price": "22.85",
+      "volume": 27749
+    },
+    {
+      "title": "成都华微",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688709&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.04%",
+      "price": "22.2",
+      "volume": 57129
+    },
+    {
+      "title": "豪恩汽电",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301488&module=hs&type=hsj",
+      "summary": "",
+      "change": "-12.02%",
+      "price": "81.21",
+      "volume": 33845
+    },
+    {
+      "title": "鼎泰高科",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301377&module=hs&type=hsj",
+      "summary": "",
+      "change": "-11.91%",
+      "price": "175.32",
+      "volume": 163888
+    },
+    {
+      "title": "骏鼎达",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301538&module=hs&type=hsj",
+      "summary": "",
+      "change": "-11.82%",
+      "price": "32.15",
+      "volume": 16349
+    },
+    {
+      "title": "盛邦安全",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsh688651&module=hs&type=hsj",
+      "summary": "",
+      "change": "-11.76%",
+      "price": "21.01",
+      "volume": 19537
+    },
+    {
+      "title": "上海艾录",
+      "url": "https://stockapp.finance.qq.com/mstats/#mod=detail&id=bjsz301062&module=hs&type=hsj",
+      "summary": "",
+      "change": "-11.75%",
+      "price": "5.86",
+      "volume": 22956
+    }
+  ]
+}

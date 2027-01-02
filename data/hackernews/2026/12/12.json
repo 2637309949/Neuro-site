@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T15:35:01.322125+00:00",
+  "source": "hackernews",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "评论数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "点赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "",
+      "author": "sfkgtbor",
+      "comments": 877,
+      "score": 1595
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "summary": "",
+      "author": "tilt",
+      "comments": 224,
+      "score": 498
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "summary": "",
+      "author": "johnwards",
+      "comments": 149,
+      "score": 487
+    },
+    {
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "summary": "",
+      "author": "jdjxicndkso",
+      "comments": 96,
+      "score": 422
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "summary": "",
+      "author": "sourdecor",
+      "comments": 77,
+      "score": 417
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "",
+      "author": "LatentFox",
+      "comments": 123,
+      "score": 411
+    },
+    {
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "summary": "",
+      "author": "RachelF",
+      "comments": 111,
+      "score": 404
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "summary": "",
+      "author": "rowbin",
+      "comments": 89,
+      "score": 353
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "summary": "",
+      "author": "simedw",
+      "comments": 81,
+      "score": 326
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "summary": "",
+      "author": "Hack3r1729",
+      "comments": 122,
+      "score": 283
+    },
+    {
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "summary": "",
+      "author": "duggan",
+      "comments": 315,
+      "score": 269
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "summary": "",
+      "author": "neil_macintyre",
+      "comments": 74,
+      "score": 210
+    },
+    {
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "summary": "",
+      "author": "DeepLogin",
+      "comments": 93,
+      "score": 182
+    },
+    {
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "summary": "",
+      "author": "louwrentius",
+      "comments": 166,
+      "score": 177
+    },
+    {
+      "title": "What's new in TensorFlow 2.22",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "summary": "",
+      "author": "bear_with_me",
+      "comments": 40,
+      "score": 158
+    },
+    {
+      "title": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "summary": "",
+      "author": "rapnie",
+      "comments": 62,
+      "score": 74
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "summary": "",
+      "author": "plainprince",
+      "comments": 43,
+      "score": 74
+    },
+    {
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "summary": "",
+      "author": "thm",
+      "comments": 29,
+      "score": 69
+    },
+    {
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "summary": "",
+      "author": "JKCalhoun",
+      "comments": 5,
+      "score": 43
+    },
+    {
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "summary": "",
+      "author": "versionninja",
+      "comments": 11,
+      "score": 42
+    },
+    {
+      "title": "The Swamp of Brilliant Ideas",
+      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "summary": "",
+      "author": "surprisetalk",
+      "comments": 7,
+      "score": 40
+    },
+    {
+      "title": "A brief story about file formats and shipping containers",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "summary": "",
+      "author": "amacneil",
+      "comments": 2,
+      "score": 39
+    },
+    {
+      "title": "Theorems That Scale",
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "summary": "",
+      "author": "eatitraw",
+      "comments": 6,
+      "score": 34
+    },
+    {
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "summary": "",
+      "author": "ieie3366",
+      "comments": 27,
+      "score": 29
+    },
+    {
+      "title": "What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "",
+      "author": "Rocka24",
+      "comments": 10,
+      "score": 17
+    },
+    {
+      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+      "summary": "",
+      "author": "zdw",
+      "comments": 1,
+      "score": 12
+    },
+    {
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "summary": "",
+      "author": "azzurriii",
+      "comments": 5,
+      "score": 11
+    },
+    {
+      "title": "Topology and Homotopy Groups of Spheres",
+      "url": "https://tobilehman.com/math/homotopy/",
+      "summary": "",
+      "author": "mathgenius",
+      "comments": 1,
+      "score": 6
+    },
+    {
+      "title": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "summary": "",
+      "author": "jonbaer",
+      "comments": 0,
+      "score": 5
+    },
+    {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "summary": "",
+      "author": "ranger_danger",
+      "comments": 1,
+      "score": 4
+    }
+  ]
+}

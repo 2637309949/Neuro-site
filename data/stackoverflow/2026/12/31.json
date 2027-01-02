@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:55:43.573583+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "How to detect the original client IP address in Django when multiple systems access the application through the same NAT/Apache server?",
+      "url": "https://stackoverflow.com/questions/80025425/how-to-detect-the-original-client-ip-address-in-django-when-multiple-systems-acc",
+      "summary": "",
+      "tags": [
+        "django",
+        "apache",
+        "http",
+        "session",
+        "mod-wsgi"
+      ],
+      "author": "user33271381",
+      "comments": 2,
+      "score": 0
+    },
+    {
+      "title": "App cannot be accessed when ufw-docker allow dokploy-traefik is used",
+      "url": "https://stackoverflow.com/questions/80025420/app-cannot-be-accessed-when-ufw-docker-allow-dokploy-traefik-is-used",
+      "summary": "",
+      "tags": [
+        "docker",
+        "traefik",
+        "ufw"
+      ],
+      "author": "D G",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "WASM Modules Running Out of Memory",
+      "url": "https://stackoverflow.com/questions/80025401/wasm-modules-running-out-of-memory",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "bioinformatics",
+        "webassembly"
+      ],
+      "author": "Ren",
+      "comments": 1,
+      "score": 4
+    },
+    {
+      "title": "Rails and PostgreSQL UUID index failing controller tests intermittently",
+      "url": "https://stackoverflow.com/questions/80025416/rails-and-postgresql-uuid-index-failing-controller-tests-intermittently",
+      "summary": "",
+      "tags": [
+        "ruby-on-rails",
+        "postgresql",
+        "uuid"
+      ],
+      "author": "RedBassett",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "How would I go about applying localStorage to this code to keep the theme applied over pages and reloads?",
+      "url": "https://stackoverflow.com/questions/80025408/how-would-i-go-about-applying-localstorage-to-this-code-to-keep-the-theme-applie",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "local-storage"
+      ],
+      "author": "vawood1601",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "Displaying a Temporal.Duration in &#39;h hours, m minutes, s.sss seconds&#39; format",
+      "url": "https://stackoverflow.com/questions/80025406/displaying-a-temporal-duration-in-h-hours-m-minutes-s-sss-seconds-format",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "temporal"
+      ],
+      "author": "Dizzy the Void",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Unable to remove references to avx code on CMakeLists",
+      "url": "https://stackoverflow.com/questions/80025418/unable-to-remove-references-to-avx-code-on-cmakelists",
+      "summary": "",
+      "tags": [
+        "gcc",
+        "cmake",
+        "avx2"
+      ],
+      "author": "user2752471",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "LiberNT blue screens in QEMU/KVM at HalAllocateAdapterChannel (STOP 0x1E / 0x7E) with default virt-manager devices",
+      "url": "https://stackoverflow.com/questions/80025412/libernt-blue-screens-in-qemu-kvm-at-halallocateadapterchannel-stop-0x1e-0x7e",
+      "summary": "",
+      "tags": [
+        "virtual-machine",
+        "qemu",
+        "kvm",
+        "react-os"
+      ],
+      "author": "freegnu",
+      "comments": 1,
+      "score": -4
+    },
+    {
+      "title": "How to detect when a cube is directly above another cube in Godot?",
+      "url": "https://stackoverflow.com/questions/80025411/how-to-detect-when-a-cube-is-directly-above-another-cube-in-godot",
+      "summary": "",
+      "tags": [
+        "godot",
+        "gdscript",
+        "godot4"
+      ],
+      "author": "Magnality",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "How to handle/create a browser and Nodejs compatible library which has imported nodejs utilities inside?",
+      "url": "https://stackoverflow.com/questions/80025404/how-to-handle-create-a-browser-and-nodejs-compatible-library-which-has-imported",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "node.js",
+        "npm",
+        "package"
+      ],
+      "author": "Тимур Бикмухаметов",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Modifying a struct inside of a struct - {error: invalid type argument of &#39;-&gt;&#39; (have &#39;date_t&#39;)}",
+      "url": "https://stackoverflow.com/questions/80025338/modifying-a-struct-inside-of-a-struct-error-invalid-type-argument-of-h",
+      "summary": "",
+      "tags": [
+        "c",
+        "pointers"
+      ],
+      "author": "XyrenExo",
+      "comments": 2,
+      "score": 5
+    },
+    {
+      "title": "Read blank field into python/pandas dataframe using read_fwf",
+      "url": "https://stackoverflow.com/questions/80025391/read-blank-field-into-python-pandas-dataframe-using-read-fwf",
+      "summary": "",
+      "tags": [
+        "python",
+        "pandas",
+        "string",
+        "read-fwf"
+      ],
+      "author": "user1464473",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Google ads showing double conversions",
+      "url": "https://stackoverflow.com/questions/80025394/google-ads-showing-double-conversions",
+      "summary": "",
+      "tags": [
+        "google-ads-api"
+      ],
+      "author": "bindhya",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "Simplifying bitwise condition (~(A[i] ^ B)) &amp; B == B for an entire array in C++",
+      "url": "https://stackoverflow.com/questions/80025259/simplifying-bitwise-condition-ai-b-b-b-for-an-entire-array-in-c",
+      "summary": "",
+      "tags": [
+        "c++",
+        "algorithm",
+        "bit-manipulation"
+      ],
+      "author": "Ujjwal",
+      "comments": 2,
+      "score": 2
+    },
+    {
+      "title": "How can I know whether the C standard guarantees something my code relies on?",
+      "url": "https://stackoverflow.com/questions/80025363/how-can-i-know-whether-the-c-standard-guarantees-something-my-code-relies-on",
+      "summary": "",
+      "tags": [
+        "advice",
+        "c"
+      ],
+      "author": "Clang",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "StaticFileCache: encoding problem when 404 page is cached",
+      "url": "https://stackoverflow.com/questions/80025313/staticfilecache-encoding-problem-when-404-page-is-cached",
+      "summary": "",
+      "tags": [
+        "typo3",
+        "typo3-extensions"
+      ],
+      "author": "t3fan",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "Why does togglePopover() immediately reopen a popover=&quot;auto&quot; when clicking the toggle button?",
+      "url": "https://stackoverflow.com/questions/80025376/why-does-togglepopover-immediately-reopen-a-popover-auto-when-clicking-the-t",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html",
+        "dom-events",
+        "popover"
+      ],
+      "author": "santhip",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "Aggregating irregular device events by SESSION boundaries",
+      "url": "https://stackoverflow.com/questions/80025310/aggregating-irregular-device-events-by-session-boundaries",
+      "summary": "",
+      "tags": [
+        "apache-iotdb",
+        "tablemodel"
+      ],
+      "author": "Alex Chen",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Git-native feature for the inverse of a submodule?",
+      "url": "https://stackoverflow.com/questions/80025385/git-native-feature-for-the-inverse-of-a-submodule",
+      "summary": "",
+      "tags": [
+        "git",
+        "github",
+        "gitlab",
+        "bitbucket",
+        "git-submodules"
+      ],
+      "author": "Philip Mather",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "Svelte global CSS issues",
+      "url": "https://stackoverflow.com/questions/80025384/svelte-global-css-issues",
+      "summary": "",
+      "tags": [
+        "css",
+        "svelte",
+        "sveltekit"
+      ],
+      "author": "sicnorpgamer",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "how to use multiple languages in java 21",
+      "url": "https://stackoverflow.com/questions/80025305/how-to-use-multiple-languages-in-java-21",
+      "summary": "",
+      "tags": [
+        "java"
+      ],
+      "author": "ByteWillow",
+      "comments": 1,
+      "score": -8
+    },
+    {
+      "title": "Google Colab &quot;GapiError: The domain policy has disabled third-party Drive apps.&quot; when creating a new notebook",
+      "url": "https://stackoverflow.com/questions/80025381/google-colab-gapierror-the-domain-policy-has-disabled-third-party-drive-apps",
+      "summary": "",
+      "tags": [
+        "jupyter-notebook",
+        "google-drive-api",
+        "google-colaboratory",
+        "google-workspace"
+      ],
+      "author": "Japneet Singh Virk",
+      "comments": 1,
+      "score": -1
+    },
+    {
+      "title": "How can I create a single page that can have different images and text without making separate pages?",
+      "url": "https://stackoverflow.com/questions/80025380/how-can-i-create-a-single-page-that-can-have-different-images-and-text-without-m",
+      "summary": "",
+      "tags": [
+        "advice",
+        "javascript",
+        "php",
+        "html",
+        "css"
+      ],
+      "author": "aphr0dite",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "How to fopen() a .bin file proposed by PhpMyadmin when clicking a BLOB cell?",
+      "url": "https://stackoverflow.com/questions/80025208/how-to-fopen-a-bin-file-proposed-by-phpmyadmin-when-clicking-a-blob-cell",
+      "summary": "",
+      "tags": [
+        "php",
+        "mysql",
+        "phpmyadmin",
+        "blob"
+      ],
+      "author": "cFreed",
+      "comments": 2,
+      "score": -2
+    },
+    {
+      "title": "Can&#39;t open image file",
+      "url": "https://stackoverflow.com/questions/80025348/cant-open-image-file",
+      "summary": "",
+      "tags": [
+        "c++",
+        "game-development",
+        "game-engine",
+        "stb-image"
+      ],
+      "author": "Kringleberg",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "uv + pyproject.toml with no module",
+      "url": "https://stackoverflow.com/questions/80025369/uv-pyproject-toml-with-no-module",
+      "summary": "",
+      "tags": [
+        "pyproject.toml",
+        "uv"
+      ],
+      "author": "Reinderien",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Is it technically possible to retrieve and download anime episodes from streaming websites such as AniWorld?",
+      "url": "https://stackoverflow.com/questions/80025372/is-it-technically-possible-to-retrieve-and-download-anime-episodes-from-streamin",
+      "summary": "",
+      "tags": [
+        "android",
+        "flutter",
+        "dart",
+        "ffmpeg",
+        "download"
+      ],
+      "author": "Killig",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Is it possible to include an element&#39;s HTML class in a CSS url() function?",
+      "url": "https://stackoverflow.com/questions/80025345/is-it-possible-to-include-an-elements-html-class-in-a-css-url-function",
+      "summary": "",
+      "tags": [
+        "html",
+        "css"
+      ],
+      "author": "flarch",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "IdeaVim: &quot;=&quot; operator does nothing in IntelliJ IDEA 2026.3",
+      "url": "https://stackoverflow.com/questions/80025297/ideavim-operator-does-nothing-in-intellij-idea-2026-3",
+      "summary": "",
+      "tags": [
+        "intellij-idea",
+        "ideavim"
+      ],
+      "author": "Vadik Sirekanyan",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "As vibe coder did you have a significant success?",
+      "url": "https://stackoverflow.com/questions/80025371/as-vibe-coder-did-you-have-a-significant-success",
+      "summary": "",
+      "tags": [
+        "artificial-intelligence",
+        "project",
+        "claude-code"
+      ],
+      "author": "JACKY",
+      "comments": 0,
+      "score": -12
+    }
+  ]
+}

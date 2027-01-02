@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T15:44:29.781383+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "How do you decide where to start when building a software project from scratch?",
+      "url": "https://stackoverflow.com/questions/80023755/how-do-you-decide-where-to-start-when-building-a-software-project-from-scratch",
+      "summary": "",
+      "tags": [
+        "software-design",
+        "project-management"
+      ],
+      "author": "Muhammad Sarfaraz",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "SSIS package error when moving a file C Sharp &quot;he directory is not empty.&quot;",
+      "url": "https://stackoverflow.com/questions/80023754/ssis-package-error-when-moving-a-file-c-sharp-he-directory-is-not-empty",
+      "summary": "",
+      "tags": [
+        "c#",
+        "ssis"
+      ],
+      "author": "Asp net core developer",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "How can I automate cleanup on Linux servers and shared NAS before storage fills up?",
+      "url": "https://stackoverflow.com/questions/80023756/how-can-i-automate-cleanup-on-linux-servers-and-shared-nas-before-storage-fills",
+      "summary": "",
+      "tags": [
+        "linux",
+        "automation",
+        "filesystems",
+        "nas"
+      ],
+      "author": "user3369545",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Statements where the subject has no prefix ignored when reading JSON-LD",
+      "url": "https://stackoverflow.com/questions/80023753/statements-where-the-subject-has-no-prefix-ignored-when-reading-json-ld",
+      "summary": "",
+      "tags": [
+        "jena",
+        "json-ld"
+      ],
+      "author": "Daan de Jong",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "How to automatically adjust R Shiny sliderInput range by date column and variable selected",
+      "url": "https://stackoverflow.com/questions/80023743/how-to-automatically-adjust-r-shiny-sliderinput-range-by-date-column-and-variabl",
+      "summary": "",
+      "tags": [
+        "r",
+        "shiny",
+        "slider"
+      ],
+      "author": "user8229029",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Best way to update platform directories",
+      "url": "https://stackoverflow.com/questions/80023749/best-way-to-update-platform-directories",
+      "summary": "",
+      "tags": [
+        "tooling-recommendation",
+        "flutter"
+      ],
+      "author": "phil magnuson",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Apple Universal Links SWCERR00303 TLS error on Delphi WebBroker (Indy TIdServerIOHandlerSSLOpenSSL)",
+      "url": "https://stackoverflow.com/questions/80023728/apple-universal-links-swcerr00303-tls-error-on-delphi-webbroker-indy-tidserveri",
+      "summary": "",
+      "tags": [
+        "iphone",
+        "delphi",
+        "indy",
+        "indy10",
+        "webbroker"
+      ],
+      "author": "Codder71",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Gmail ignores my whole &lt;style&gt; block when it contains @font-face with unicode-range",
+      "url": "https://stackoverflow.com/questions/80023725/gmail-ignores-my-whole-style-block-when-it-contains-font-face-with-unicode-ra",
+      "summary": "",
+      "tags": [
+        "css",
+        "gmail",
+        "html-email",
+        "font-face"
+      ],
+      "author": "maraswrona",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Spring Web RestControllerAdvice/ExceptionHandler finer-grained handler specifications",
+      "url": "https://stackoverflow.com/questions/80023705/spring-web-restcontrolleradvice-exceptionhandler-finer-grained-handler-specifica",
+      "summary": "",
+      "tags": [
+        "java",
+        "spring-mvc"
+      ],
+      "author": "Toto",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "How can I monitor the execution duration of SKILL code and the tools it invokes?",
+      "url": "https://stackoverflow.com/questions/80023711/how-can-i-monitor-the-execution-duration-of-skill-code-and-the-tools-it-invokes",
+      "summary": "",
+      "tags": [
+        "langchain",
+        "langgraph"
+      ],
+      "author": "Wei",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "How to apply Shiny app theming to ggiraph graphics with Thematic",
+      "url": "https://stackoverflow.com/questions/80023720/how-to-apply-shiny-app-theming-to-ggiraph-graphics-with-thematic",
+      "summary": "",
+      "tags": [
+        "r",
+        "ggplot2",
+        "shiny"
+      ],
+      "author": "osc07",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "An INT32 inspection filter matches a row through an out-of-range reference value",
+      "url": "https://stackoverflow.com/questions/80023710/an-int32-inspection-filter-matches-a-row-through-an-out-of-range-reference-value",
+      "summary": "",
+      "tags": [
+        "apache-iotdb",
+        "tablemodel",
+        "int32"
+      ],
+      "author": "Alex Chen",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "SQL Server MERGE fails with error 8672 when migrating Oracle data synchronization logic",
+      "url": "https://stackoverflow.com/questions/80023661/sql-server-merge-fails-with-error-8672-when-migrating-oracle-data-synchronizatio",
+      "summary": "",
+      "tags": [
+        "sql-server"
+      ],
+      "author": "David Chen",
+      "comments": 2,
+      "score": 2
+    },
+    {
+      "title": "Repeated pump queries keep paying a schema-fetch cost on a template-backed device",
+      "url": "https://stackoverflow.com/questions/80023687/repeated-pump-queries-keep-paying-a-schema-fetch-cost-on-a-template-backed-devic",
+      "summary": "",
+      "tags": [
+        "performance",
+        "apache-iotdb",
+        "treemodel"
+      ],
+      "author": "Alex Chen",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "How to get AST nodes as statements in TypeScript 7.1",
+      "url": "https://stackoverflow.com/questions/80023682/how-to-get-ast-nodes-as-statements-in-typescript-7-1",
+      "summary": "",
+      "tags": [
+        "typescript",
+        "parsing"
+      ],
+      "author": "Roki Turner",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "How can I efficiently calculate intersections between infinite volumes",
+      "url": "https://stackoverflow.com/questions/80023671/how-can-i-efficiently-calculate-intersections-between-infinite-volumes",
+      "summary": "",
+      "tags": [
+        "algorithm",
+        "performance",
+        "data-structures",
+        "geometry"
+      ],
+      "author": "Darcy Vilkner",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Why is there a scrollbar even though the content of the page fits on the screen?",
+      "url": "https://stackoverflow.com/questions/80023659/why-is-there-a-scrollbar-even-though-the-content-of-the-page-fits-on-the-screen",
+      "summary": "",
+      "tags": [
+        "html",
+        "css"
+      ],
+      "author": "Black Ink Games",
+      "comments": 1,
+      "score": 4
+    },
+    {
+      "title": "How can I get pooled proportions of a variable (vaccine brand) for a subgroup (no. of doses given) in a meta-analysis of proportions?",
+      "url": "https://stackoverflow.com/questions/80023668/how-can-i-get-pooled-proportions-of-a-variable-vaccine-brand-for-a-subgroup-n",
+      "summary": "",
+      "tags": [
+        "r",
+        "metadata",
+        "metafor",
+        "meta-analysis"
+      ],
+      "author": "Shubh Shah",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "Word interop paste command failing in .NET 10",
+      "url": "https://stackoverflow.com/questions/80023652/word-interop-paste-command-failing-in-net-10",
+      "summary": "",
+      "tags": [
+        "c#",
+        "exception",
+        "office-interop",
+        ".net-10.0"
+      ],
+      "author": "PeterE",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Spring boot application hangs",
+      "url": "https://stackoverflow.com/questions/80023545/spring-boot-application-hangs",
+      "summary": "",
+      "tags": [
+        "java",
+        "spring-boot"
+      ],
+      "author": "Gert-Jan",
+      "comments": 1,
+      "score": 4
+    },
+    {
+      "title": "Receiving incomplete data from the Weather.com API",
+      "url": "https://stackoverflow.com/questions/80023590/receiving-incomplete-data-from-the-weather-com-api",
+      "summary": "",
+      "tags": [
+        "c#",
+        "http",
+        "caching",
+        "blazor"
+      ],
+      "author": "straddevari",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Adding content directly to log file error",
+      "url": "https://stackoverflow.com/questions/80023640/adding-content-directly-to-log-file-error",
+      "summary": "",
+      "tags": [
+        "powershell",
+        "error-handling",
+        "logfile"
+      ],
+      "author": "A Dog On A Plane",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "Why is the ucontex abi not working for me?",
+      "url": "https://stackoverflow.com/questions/80023627/why-is-the-ucontex-abi-not-working-for-me",
+      "summary": "",
+      "tags": [
+        "c",
+        "coroutine",
+        "ucontext"
+      ],
+      "author": "p1xel12",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "How to place value labels above each bar in a grouped bar chart (pandas unstack + matplotlib)?",
+      "url": "https://stackoverflow.com/questions/80023629/how-to-place-value-labels-above-each-bar-in-a-grouped-bar-chart-pandas-unstack",
+      "summary": "",
+      "tags": [
+        "python",
+        "matplotlib",
+        "bar-chart",
+        "data-analysis"
+      ],
+      "author": "niixryniixry",
+      "comments": 2,
+      "score": 2
+    },
+    {
+      "title": "How should the event log and event log source be specified?",
+      "url": "https://stackoverflow.com/questions/80023620/how-should-the-event-log-and-event-log-source-be-specified",
+      "summary": "",
+      "tags": [
+        "c#",
+        "dependency-injection",
+        ".net-9.0",
+        "ilogger"
+      ],
+      "author": "kahakella",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Not able to process labelled character variable - Can&#39;t combine &lt;labelled&gt; and &lt;character&gt;",
+      "url": "https://stackoverflow.com/questions/80023583/not-able-to-process-labelled-character-variable-cant-combine-labelled-and",
+      "summary": "",
+      "tags": [
+        "r",
+        "gtsummary",
+        "hmisc",
+        "vctrs"
+      ],
+      "author": "lindre3000",
+      "comments": 2,
+      "score": 4
+    },
+    {
+      "title": "Primitive(&quot;@&quot;) error when using stat_density_2d()",
+      "url": "https://stackoverflow.com/questions/80023616/primitive-error-when-using-stat-density-2d",
+      "summary": "",
+      "tags": [
+        "r",
+        "ggplot2"
+      ],
+      "author": "charnetics",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "What do the Intel i386 Debug and Test registers do?",
+      "url": "https://stackoverflow.com/questions/80023546/what-do-the-intel-i386-debug-and-test-registers-do",
+      "summary": "",
+      "tags": [
+        "assembly",
+        "x86",
+        "hardware",
+        "cpu-registers"
+      ],
+      "author": "Keinnachname",
+      "comments": 0,
+      "score": 7
+    },
+    {
+      "title": "I am struggling with whether to use i &lt; j or i &lt;= j in Binary Search",
+      "url": "https://stackoverflow.com/questions/80023603/i-am-struggling-with-whether-to-use-i-j-or-i-j-in-binary-search",
+      "summary": "",
+      "tags": [
+        "advice",
+        "if-statement",
+        "conditional-statements",
+        "binary-search"
+      ],
+      "author": "jayesh patil",
+      "comments": 0,
+      "score": -13
+    },
+    {
+      "title": "Image.darknet not installing in RStudio",
+      "url": "https://stackoverflow.com/questions/80023555/image-darknet-not-installing-in-rstudio",
+      "summary": "",
+      "tags": [
+        "r",
+        "deep-learning",
+        "conv-neural-network",
+        "object-detection",
+        "pre-trained-model"
+      ],
+      "author": "Arun Kumar Sharma",
+      "comments": 1,
+      "score": 0
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:41:22.170098+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Java is not running in VS Code",
+      "url": "https://stackoverflow.com/questions/80019294/java-is-not-running-in-vs-code",
+      "summary": "",
+      "tags": [
+        "java",
+        "visual-studio",
+        "vs-code"
+      ],
+      "author": "mix gaming",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Subject: Hosting site &quot;velvet-tz&quot; — TLS handshake hangs/fails consistently (not an ISP/regional issue)",
+      "url": "https://stackoverflow.com/questions/80019280/subject-hosting-site-velvet-tz-tls-handshake-hangs-fails-consistently-not",
+      "summary": "",
+      "tags": [
+        "firebase",
+        "ssl",
+        "hosting",
+        "firebase-hosting"
+      ],
+      "author": "Gio and Associates",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Error with wheel while trying to install pygame",
+      "url": "https://stackoverflow.com/questions/80019268/error-with-wheel-while-trying-to-install-pygame",
+      "summary": "",
+      "tags": [
+        "python",
+        "windows",
+        "pip",
+        "pygame",
+        "setuptools"
+      ],
+      "author": "Ron",
+      "comments": 3,
+      "score": 3
+    },
+    {
+      "title": "how to find record-breaking max temperatures with numpy masking",
+      "url": "https://stackoverflow.com/questions/80019272/how-to-find-record-breaking-max-temperatures-with-numpy-masking",
+      "summary": "",
+      "tags": [
+        "numpy"
+      ],
+      "author": "Elisa Ramosacoj",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Android 12 - location permission",
+      "url": "https://stackoverflow.com/questions/80019215/android-12-location-permission",
+      "summary": "",
+      "tags": [
+        "android",
+        "permissions"
+      ],
+      "author": "Paul Queen Soft",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Generic-Type Linked Lists with void Pointers and memcpy",
+      "url": "https://stackoverflow.com/questions/80019187/generic-type-linked-lists-with-void-pointers-and-memcpy",
+      "summary": "",
+      "tags": [
+        "c",
+        "pointers",
+        "linked-list",
+        "game-development",
+        "game-engine"
+      ],
+      "author": "Perry",
+      "comments": 3,
+      "score": 1
+    },
+    {
+      "title": "How can I launch a GUI child process as the original interactive Windows user from an elevated Node.js process?",
+      "url": "https://stackoverflow.com/questions/80019265/how-can-i-launch-a-gui-child-process-as-the-original-interactive-windows-user-fr",
+      "summary": "",
+      "tags": [
+        "node.js",
+        "windows",
+        "child-process",
+        "named-pipes",
+        "windows-security"
+      ],
+      "author": "Fields Groover",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Google Calendar API v3 — Secondary calendar returns an owner ACL matching its own resource ID",
+      "url": "https://stackoverflow.com/questions/80019264/google-calendar-api-v3-secondary-calendar-returns-an-owner-acl-matching-its-ow",
+      "summary": "",
+      "tags": [
+        "google-calendar-api",
+        "google-workspace"
+      ],
+      "author": "Brian Watts",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "How to deal with distributed caching and kafka outbox pattern",
+      "url": "https://stackoverflow.com/questions/80019202/how-to-deal-with-distributed-caching-and-kafka-outbox-pattern",
+      "summary": "",
+      "tags": [
+        "c#",
+        "apache-kafka",
+        "redis",
+        "architecture"
+      ],
+      "author": "AkKarga",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Is it undefined behavior if const member function changes *this through its argument?",
+      "url": "https://stackoverflow.com/questions/80019008/is-it-undefined-behavior-if-const-member-function-changes-this-through-its-argu",
+      "summary": "",
+      "tags": [
+        "c++",
+        "language-lawyer",
+        "member-functions"
+      ],
+      "author": "3CEZVQ",
+      "comments": 4,
+      "score": 8
+    },
+    {
+      "title": "Gas Molecular Dynamics Particle Annihilation Despite 1fs and 0.5fs Timesteps",
+      "url": "https://stackoverflow.com/questions/80019241/gas-molecular-dynamics-particle-annihilation-despite-1fs-and-0-5fs-timesteps",
+      "summary": "",
+      "tags": [
+        "python",
+        "numpy",
+        "pytorch",
+        "physics",
+        "chemistry"
+      ],
+      "author": "Jay Reddy",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Apache can&#39;t follow symlink it has access to",
+      "url": "https://stackoverflow.com/questions/80019254/apache-cant-follow-symlink-it-has-access-to",
+      "summary": "",
+      "tags": [
+        "linux",
+        "permissions",
+        "filesystems",
+        "apache2",
+        "symlink"
+      ],
+      "author": "Coarse Rosinflower",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Is it possible to get a pointer to the current function using a macro in C?",
+      "url": "https://stackoverflow.com/questions/80019118/is-it-possible-to-get-a-pointer-to-the-current-function-using-a-macro-in-c",
+      "summary": "",
+      "tags": [
+        "c",
+        "function",
+        "macros"
+      ],
+      "author": "p1xel12",
+      "comments": 4,
+      "score": 7
+    },
+    {
+      "title": "Trying to write a console app in Kotlin, getting errors",
+      "url": "https://stackoverflow.com/questions/80019231/trying-to-write-a-console-app-in-kotlin-getting-errors",
+      "summary": "",
+      "tags": [
+        "android-studio"
+      ],
+      "author": "Neil",
+      "comments": 1,
+      "score": -7
+    },
+    {
+      "title": "C++ error: no matching function for call to ‘construct_at",
+      "url": "https://stackoverflow.com/questions/80019233/c-error-no-matching-function-for-call-to-construct-at",
+      "summary": "",
+      "tags": [
+        "c++",
+        "game-engine"
+      ],
+      "author": "Dj GIggle Nuts",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "AADSTS700213 &quot;No matching federated identity record found&quot; in GitHub Actions azure/login – which subject does GitHub send?",
+      "url": "https://stackoverflow.com/questions/80019248/aadsts700213-no-matching-federated-identity-record-found-in-github-actions-azu",
+      "summary": "",
+      "tags": [
+        "azure",
+        "azure-active-directory",
+        "github-actions",
+        "openid-connect",
+        "azure-cli"
+      ],
+      "author": "Wojtek",
+      "comments": 1,
+      "score": -3
+    },
+    {
+      "title": "Why can I not git-ignore &quot;androidTestResultsUserPreferences.xml&quot;?",
+      "url": "https://stackoverflow.com/questions/80019247/why-can-i-not-git-ignore-androidtestresultsuserpreferences-xml",
+      "summary": "",
+      "tags": [
+        "android-studio"
+      ],
+      "author": "mmo",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Why do my training and testing DataFrames have different columns after using pd.get_dummies()?",
+      "url": "https://stackoverflow.com/questions/80019232/why-do-my-training-and-testing-dataframes-have-different-columns-after-using-pd",
+      "summary": "",
+      "tags": [
+        "python",
+        "pandas",
+        "machine-learning",
+        "scikit-learn"
+      ],
+      "author": "Abhinav kumar",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Which is the best way to use Google Sans on my Android Compose app?",
+      "url": "https://stackoverflow.com/questions/80019200/which-is-the-best-way-to-use-google-sans-on-my-android-compose-app",
+      "summary": "",
+      "tags": [
+        "android",
+        "material-ui",
+        "fonts",
+        "android-jetpack-compose",
+        "material-design"
+      ],
+      "author": "Miguel Soto",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo",
+      "url": "https://stackoverflow.com/questions/80019213/definesitemapschema-loop-image-error-nuxt-content-nuxt-seo",
+      "summary": "",
+      "tags": [
+        "nuxt.js",
+        "nuxt-content"
+      ],
+      "author": "Kertonli",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How to `git revert` with a dirty tree/unstaged changes?",
+      "url": "https://stackoverflow.com/questions/80019229/how-to-git-revert-with-a-dirty-tree-unstaged-changes",
+      "summary": "",
+      "tags": [
+        "git",
+        "git-revert"
+      ],
+      "author": "Atemu",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "CreateProcessWithTokenW fails with Access Denied",
+      "url": "https://stackoverflow.com/questions/80019185/createprocesswithtokenw-fails-with-access-denied",
+      "summary": "",
+      "tags": [
+        "winapi",
+        "impersonation",
+        "createprocess"
+      ],
+      "author": "Steatoda",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "How to make an element ignore overflow:hidden property of a higher-level ancestor",
+      "url": "https://stackoverflow.com/questions/80019216/how-to-make-an-element-ignore-overflowhidden-property-of-a-higher-level-ancesto",
+      "summary": "",
+      "tags": [
+        "html",
+        "css"
+      ],
+      "author": "JacaneU",
+      "comments": 2,
+      "score": 0
+    },
+    {
+      "title": "Heredoc Bash syntax with a redirection",
+      "url": "https://stackoverflow.com/questions/80019010/heredoc-bash-syntax-with-a-redirection",
+      "summary": "",
+      "tags": [
+        "bash",
+        "heredoc"
+      ],
+      "author": "Zakaria",
+      "comments": 3,
+      "score": 3
+    },
+    {
+      "title": "retrieving all comments on posts",
+      "url": "https://stackoverflow.com/questions/80019218/retrieving-all-comments-on-posts",
+      "summary": "",
+      "tags": [
+        "laravel",
+        "vue.js"
+      ],
+      "author": "BAYA",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "Converting any PDF to PDF/X-4 format in a FOSS workflow",
+      "url": "https://stackoverflow.com/questions/80019214/converting-any-pdf-to-pdf-x-4-format-in-a-foss-workflow",
+      "summary": "",
+      "tags": [
+        "pdf",
+        "printing",
+        "open-source",
+        "ghostscript",
+        "cmyk"
+      ],
+      "author": "pee-j",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Understanding ESP32S3 progmem",
+      "url": "https://stackoverflow.com/questions/80019211/understanding-esp32s3-progmem",
+      "summary": "",
+      "tags": [
+        "c++",
+        "esp32"
+      ],
+      "author": "Hokahonay",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "After upgrade to Gradle 9.9.1, getting &quot;Supplied proguard configuration does not exist&quot; error for Flutter app",
+      "url": "https://stackoverflow.com/questions/80019203/after-upgrade-to-gradle-9-9-1-getting-supplied-proguard-configuration-does-not",
+      "summary": "",
+      "tags": [
+        "android",
+        "flutter",
+        "gradle"
+      ],
+      "author": "jaseelder",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "I narrowed a segfault to 22 lines of code, but I already accounted for null terminators in dynamic memory and variable limits. What else could it be?",
+      "url": "https://stackoverflow.com/questions/80018742/i-narrowed-a-segfault-to-22-lines-of-code-but-i-already-accounted-for-null-term",
+      "summary": "",
+      "tags": [
+        "c",
+        "struct",
+        "buffer-overflow"
+      ],
+      "author": "Enny",
+      "comments": 3,
+      "score": 14
+    },
+    {
+      "title": "Making whiptail usable with a non-color xterm",
+      "url": "https://stackoverflow.com/questions/80019209/making-whiptail-usable-with-a-non-color-xterm",
+      "summary": "",
+      "tags": [
+        "shell",
+        "xterm",
+        "whiptail"
+      ],
+      "author": "Robert Heller",
+      "comments": 0,
+      "score": -5
+    }
+  ]
+}

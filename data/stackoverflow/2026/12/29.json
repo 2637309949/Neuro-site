@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:15:42.226341+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "What are the trade-offs between a CHAR primary key vs INT/BIGINT in MySQL InnoDB?",
+      "url": "https://stackoverflow.com/questions/80025079/what-are-the-trade-offs-between-a-char-primary-key-vs-int-bigint-in-mysql-innodb",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "mysql",
+        "database-design",
+        "primary-key",
+        "uuid"
+      ],
+      "author": "Bitcot",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Datepicker `.update()` dispatches synthetic `change` event and marks forms “Not Saved” on load",
+      "url": "https://stackoverflow.com/questions/80025074/datepicker-update-dispatches-synthetic-change-event-and-marks-forms-not",
+      "summary": "",
+      "tags": [
+        "frappe"
+      ],
+      "author": "Prashant Kamble",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "What should employees do when a company repeatedly delays salary payments and PF updates?",
+      "url": "https://stackoverflow.com/questions/80025070/what-should-employees-do-when-a-company-repeatedly-delays-salary-payments-and-pf",
+      "summary": "",
+      "tags": [
+        "advice"
+      ],
+      "author": "Shazid",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "How do I nest rounded corners so they align perfectly?",
+      "url": "https://stackoverflow.com/questions/80025065/how-do-i-nest-rounded-corners-so-they-align-perfectly",
+      "summary": "",
+      "tags": [
+        "android",
+        "android-jetpack-compose",
+        "border",
+        "border-radius"
+      ],
+      "author": "SMBiggs",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Why does unix_timestamp() still fail the IMMUTABLE check in a KingbaseES partition key after being redefined?",
+      "url": "https://stackoverflow.com/questions/80025056/why-does-unix-timestamp-still-fail-the-immutable-check-in-a-kingbasees-partiti",
+      "summary": "",
+      "tags": [
+        "migration",
+        "kingbasees"
+      ],
+      "author": "David Chen",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "Data redesign for aggregation",
+      "url": "https://stackoverflow.com/questions/80025063/data-redesign-for-aggregation",
+      "summary": "",
+      "tags": [
+        "sql",
+        "tableau-api"
+      ],
+      "author": "Freniks",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "vue + chartjs raises &quot;Missing ref owner&quot;",
+      "url": "https://stackoverflow.com/questions/80025052/vue-chartjs-raises-missing-ref-owner",
+      "summary": "",
+      "tags": [
+        "vue.js",
+        "chart.js",
+        "vue-chartjs"
+      ],
+      "author": "Rene A.",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Having trouble with mincoro&#39;s yield/resume",
+      "url": "https://stackoverflow.com/questions/80025060/having-trouble-with-mincoros-yield-resume",
+      "summary": "",
+      "tags": [
+        "c",
+        "game-engine",
+        "coroutine"
+      ],
+      "author": "p1xel12",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "libreoffice-calc Custom Function getData(?) and getFormula()",
+      "url": "https://stackoverflow.com/questions/80025053/libreoffice-calc-custom-function-getdata-and-getformula",
+      "summary": "",
+      "tags": [
+        "libreoffice-calc",
+        "basic"
+      ],
+      "author": "lanewsa",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How to render an AdaptiveIconDrawable monochrome in Jetpack Compose?",
+      "url": "https://stackoverflow.com/questions/80025054/how-to-render-an-adaptiveicondrawable-monochrome-in-jetpack-compose",
+      "summary": "",
+      "tags": [
+        "android",
+        "android-jetpack-compose"
+      ],
+      "author": "AdamMc331",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Return all quote rows tied for the widest spread at each snapshot",
+      "url": "https://stackoverflow.com/questions/80025055/return-all-quote-rows-tied-for-the-widest-spread-at-each-snapshot",
+      "summary": "",
+      "tags": [
+        "sql",
+        "dolphindb"
+      ],
+      "author": "Amelia",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How do I determine where a LazyLock&lt;Mutex&lt;SomeType&gt;&gt; lock is being held in Rust?",
+      "url": "https://stackoverflow.com/questions/80025048/how-do-i-determine-where-a-lazylockmutexsometype-lock-is-being-held-in-rust",
+      "summary": "",
+      "tags": [
+        "rust",
+        "gdb",
+        "lldb",
+        "actix-web"
+      ],
+      "author": "Kseniya Kolokolkina",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "I found &quot;hidden&quot; files in my C drive and they looked nefarious after a refresh and I saw under msinfo32 &quot;App Control for Business policies Enabled&quot;",
+      "url": "https://stackoverflow.com/questions/80025042/i-found-hidden-files-in-my-c-drive-and-they-looked-nefarious-after-a-refresh-a",
+      "summary": "",
+      "tags": [
+        "powershell",
+        "remote-access",
+        "policy",
+        "reinstall"
+      ],
+      "author": "Austin K Gatlin",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "How do I help a user in my IOS app move their camera to take a photo of a specific item?",
+      "url": "https://stackoverflow.com/questions/80025037/how-do-i-help-a-user-in-my-ios-app-move-their-camera-to-take-a-photo-of-a-specif",
+      "summary": "",
+      "tags": [
+        "ios",
+        "swift",
+        "computer-vision",
+        "coreml"
+      ],
+      "author": "Oliver",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "Arch linux, River desktop, black screen besides cursor after login",
+      "url": "https://stackoverflow.com/questions/80025039/arch-linux-river-desktop-black-screen-besides-cursor-after-login",
+      "summary": "",
+      "tags": [
+        "linux"
+      ],
+      "author": "King Of Noobs",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "How can I export a PDF link with null /XYZ coordinates to XFDF in iText for Java?",
+      "url": "https://stackoverflow.com/questions/80024950/how-can-i-export-a-pdf-link-with-null-xyz-coordinates-to-xfdf-in-itext-for-java",
+      "summary": "",
+      "tags": [
+        "java",
+        "pdf",
+        "itext7"
+      ],
+      "author": "Dimitris Bouras",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Unexpected slowness of 16-bit memory operations comparing to 8-bit, 32-bit and 64-bit operations",
+      "url": "https://stackoverflow.com/questions/80024850/unexpected-slowness-of-16-bit-memory-operations-comparing-to-8-bit-32-bit-and-6",
+      "summary": "",
+      "tags": [
+        "c++",
+        "performance",
+        "assembly",
+        "x86",
+        "cpu-architecture"
+      ],
+      "author": "Alex Guteniev",
+      "comments": 2,
+      "score": 9
+    },
+    {
+      "title": "HTML/CSS Editing an SVG so that parts of it become radio buttons",
+      "url": "https://stackoverflow.com/questions/80024982/html-css-editing-an-svg-so-that-parts-of-it-become-radio-buttons",
+      "summary": "",
+      "tags": [
+        "html",
+        "css",
+        "svg"
+      ],
+      "author": "ATSOC",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "&#39;git submodule update&#39; uses bitbucket.org instead of ssh.bitbucket.org",
+      "url": "https://stackoverflow.com/questions/80024972/git-submodule-update-uses-bitbucket-org-instead-of-ssh-bitbucket-org",
+      "summary": "",
+      "tags": [
+        "git",
+        "git-submodules"
+      ],
+      "author": "M Webjorn",
+      "comments": 2,
+      "score": 1
+    },
+    {
+      "title": "Generating XML from a fixed template with dynamic and repeating sections",
+      "url": "https://stackoverflow.com/questions/80024992/generating-xml-from-a-fixed-template-with-dynamic-and-repeating-sections",
+      "summary": "",
+      "tags": [
+        "advice",
+        "java",
+        "xml",
+        "xml-parsing"
+      ],
+      "author": "AlbertAlex",
+      "comments": 1,
+      "score": -3
+    },
+    {
+      "title": "How can I create a mobile application and connect it to Telegram?",
+      "url": "https://stackoverflow.com/questions/80025005/how-can-i-create-a-mobile-application-and-connect-it-to-telegram",
+      "summary": "",
+      "tags": [
+        "android"
+      ],
+      "author": "Muhammadyusuf Mahammadov",
+      "comments": 1,
+      "score": -7
+    },
+    {
+      "title": "How do I make Chromium use the custom font I have on my website?",
+      "url": "https://stackoverflow.com/questions/80024914/how-do-i-make-chromium-use-the-custom-font-i-have-on-my-website",
+      "summary": "",
+      "tags": [
+        "html",
+        "css",
+        "webfonts"
+      ],
+      "author": "Noah Yorgey",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "Does FileUtil.getParentDirectoryUri() require an absolute path?",
+      "url": "https://stackoverflow.com/questions/80024928/does-fileutil-getparentdirectoryuri-require-an-absolute-path",
+      "summary": "",
+      "tags": [
+        "java",
+        "itext7"
+      ],
+      "author": "Dimitris Bouras",
+      "comments": 1,
+      "score": -5
+    },
+    {
+      "title": "How can I check whether an iText paragraph has a stroke color set?",
+      "url": "https://stackoverflow.com/questions/80024918/how-can-i-check-whether-an-itext-paragraph-has-a-stroke-color-set",
+      "summary": "",
+      "tags": [
+        "java",
+        "itext7"
+      ],
+      "author": "Dimitris Bouras",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "ReferenceError: navigator is not defined",
+      "url": "https://stackoverflow.com/questions/80025000/referenceerror-navigator-is-not-defined",
+      "summary": "",
+      "tags": [
+        "reactjs",
+        "typescript"
+      ],
+      "author": "x3ra",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "How can I improve my speed of website and how can I enhance the toolbase website",
+      "url": "https://stackoverflow.com/questions/80024978/how-can-i-improve-my-speed-of-website-and-how-can-i-enhance-the-toolbase-website",
+      "summary": "",
+      "tags": [
+        "reactjs"
+      ],
+      "author": "Ali Hamza",
+      "comments": 0,
+      "score": -13
+    },
+    {
+      "title": "What is the value of the CS register when the CPU initializes?",
+      "url": "https://stackoverflow.com/questions/80024968/what-is-the-value-of-the-cs-register-when-the-cpu-initializes",
+      "summary": "",
+      "tags": [
+        "x86",
+        "bios"
+      ],
+      "author": "Huang Wen Meng",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "ptautogui.pixel() seems to think it&#39;s taking in 3 arguments",
+      "url": "https://stackoverflow.com/questions/80024962/ptautogui-pixel-seems-to-think-its-taking-in-3-arguments",
+      "summary": "",
+      "tags": [
+        "python",
+        "pyautogui"
+      ],
+      "author": "5anz",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Temml.js rendering of tagged equations: unable to get tag aligned to right end of block",
+      "url": "https://stackoverflow.com/questions/80024921/temml-js-rendering-of-tagged-equations-unable-to-get-tag-aligned-to-right-end-o",
+      "summary": "",
+      "tags": [
+        "mathml"
+      ],
+      "author": "JFredrikson",
+      "comments": 0,
+      "score": 3
+    },
+    {
+      "title": "Trying to make a metadata in csv to upload on opensea",
+      "url": "https://stackoverflow.com/questions/80024983/trying-to-make-a-metadata-in-csv-to-upload-on-opensea",
+      "summary": "",
+      "tags": [
+        "opensea"
+      ],
+      "author": "GeraldineRyan",
+      "comments": 0,
+      "score": -11
+    }
+  ]
+}

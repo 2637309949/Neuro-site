@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:40:24.226142+00:00",
+  "source": "github",
+  "count": 18,
+  "columns": [
+    {
+      "name": "项目名",
+      "key": "repo",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "描述",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "语言",
+      "key": "language",
+      "type": "text",
+      "placement": "title"
+    },
+    {
+      "name": "总星数",
+      "key": "stars",
+      "type": "metric",
+      "icon": "Star"
+    },
+    {
+      "name": "今日星数",
+      "key": "today_stars",
+      "type": "metric",
+      "icon": "TrendingUp"
+    }
+  ],
+  "items": [
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars": 170648,
+      "today_stars": 1251
+    },
+    {
+      "title": "google-gemini/demolab",
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 9644,
+      "today_stars": 560
+    },
+    {
+      "title": "google/skills",
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills",
+      "summary": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 27567,
+      "today_stars": 267
+    },
+    {
+      "title": "NVIDIA/NOCA",
+      "repo": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 12592,
+      "today_stars": 1669
+    },
+    {
+      "title": "earendil-works/pi",
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars": 129548,
+      "today_stars": 422
+    },
+    {
+      "title": "stablyai/orca",
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 211911,
+      "today_stars": 3035
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 10506,
+      "today_stars": 986
+    },
+    {
+      "title": "f/prompts.chat",
+      "repo": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "stars": 181364,
+      "today_stars": 127
+    },
+    {
+      "title": "hacksider/Deep-Live-Cam",
+      "repo": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "summary": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102164,
+      "today_stars": 450
+    },
+    {
+      "title": "alibaba/open-code-review",
+      "repo": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60980,
+      "today_stars": 444
+    },
+    {
+      "title": "BerriAI/litellm",
+      "repo": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65863,
+      "today_stars": 75
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars": 14317,
+      "today_stars": 373
+    },
+    {
+      "title": "anthropics/skills",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "summary": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 212051,
+      "today_stars": 414
+    },
+    {
+      "title": "pingdotgg/t3code",
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 111368,
+      "today_stars": 1051
+    },
+    {
+      "title": "anthropics/sandbox-runtime",
+      "repo": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "summary": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "stars": 8507,
+      "today_stars": 435
+    },
+    {
+      "title": "pydantic/monty",
+      "repo": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "summary": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 9958,
+      "today_stars": 118
+    },
+    {
+      "title": "Thysrael/Horizon",
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 17276,
+      "today_stars": 361
+    },
+    {
+      "title": "x119/OpenIHU",
+      "repo": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "summary": "Take control of your Volvo.",
+      "language": "Python",
+      "stars": 268,
+      "today_stars": 37
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "date": "2027-01-03",
+  "generated_at": "2027-01-02T16:14:03.906728+00:00",
+  "source": "github",
+  "count": 15,
+  "columns": [
+    {
+      "name": "项目名",
+      "key": "repo",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "描述",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "语言",
+      "key": "language",
+      "type": "text",
+      "placement": "title"
+    },
+    {
+      "name": "总星数",
+      "key": "stars",
+      "type": "metric",
+      "icon": "Star"
+    },
+    {
+      "name": "今日星数",
+      "key": "today_stars",
+      "type": "metric",
+      "icon": "TrendingUp"
+    }
+  ],
+  "items": [
+    {
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+      "language": "Rust",
+      "stars": 10816,
+      "today_stars": 1978
+    },
+    {
+      "title": "soxoj/maigret",
+      "repo": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars": 44266,
+      "today_stars": 832
+    },
+    {
+      "title": "NVIDIA/SkillEvaluator",
+      "repo": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "summary": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "stars": 6349,
+      "today_stars": 783
+    },
+    {
+      "title": "firecrawl/firecrawl",
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "stars": 229080,
+      "today_stars": 1120
+    },
+    {
+      "title": "hatchet-dev/hatchet",
+      "repo": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars": 9361,
+      "today_stars": 403
+    },
+    {
+      "title": "mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 365857,
+      "today_stars": 1518
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars": 10816,
+      "today_stars": 616
+    },
+    {
+      "title": "LadybirdBrowser/ladybird",
+      "repo": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "summary": "Truly independent web browser",
+      "language": "Rust",
+      "stars": 73862,
+      "today_stars": 399
+    },
+    {
+      "title": "AlexsJones/llmfit",
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 42726,
+      "today_stars": 385
+    },
+    {
+      "title": "anefzaoui/misterdownloadmanager",
+      "repo": "anefzaoui/misterdownloadmanager",
+      "url": "https://github.com/anefzaoui/misterdownloadmanager",
+      "summary": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "language": "Rust",
+      "stars": 29478,
+      "today_stars": 383
+    },
+    {
+      "title": "storytold/craft-anything",
+      "repo": "storytold/craft-anything",
+      "url": "https://github.com/storytold/craft-anything",
+      "summary": "Craft Anything: understand how any software works, and craft your own.",
+      "language": "Rust",
+      "stars": 59153,
+      "today_stars": 848
+    },
+    {
+      "title": "stanfordnlp/dspy",
+      "repo": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "summary": "DSPy: The framework for programming—not prompting—language models",
+      "language": "Python",
+      "stars": 40310,
+      "today_stars": 364
+    },
+    {
+      "title": "monicahq/monica",
+      "repo": "monicahq/monica",
+      "url": "https://github.com/monicahq/monica",
+      "summary": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "language": "PHP",
+      "stars": 26814,
+      "today_stars": 149
+    },
+    {
+      "title": "t8y2/motty",
+      "repo": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "summary": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "stars": 7342,
+      "today_stars": 644
+    },
+    {
+      "title": "unslothai/unsloth",
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 86881,
+      "today_stars": 454
+    }
+  ]
+}

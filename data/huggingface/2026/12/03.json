@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T22:42:22.912393+00:00",
+  "source": "huggingface",
+  "count": 30,
+  "columns": [
+    {
+      "name": "模型名",
+      "key": "model",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "下载量",
+      "key": "downloads",
+      "type": "metric",
+      "icon": "Download"
+    },
+    {
+      "name": "点赞数",
+      "key": "likes",
+      "type": "metric",
+      "icon": "Heart"
+    }
+  ],
+  "items": [
+    {
+      "title": "Amazon-FMR/Ergo",
+      "model": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "Text Generation",
+      "downloads": 5,
+      "likes": 1570
+    },
+    {
+      "title": "baidu/Unlimited-SVG",
+      "model": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "Image-Text-to-Text",
+      "downloads": 1,
+      "likes": 1320
+    },
+    {
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "model": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "Image-Text-to-Text",
+      "downloads": 2,
+      "likes": 3880
+    },
+    {
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "model": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "Text Generation",
+      "downloads": 8,
+      "likes": 1070
+    },
+    {
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "model": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "summary": "Image-to-Image",
+      "downloads": 10,
+      "likes": 556
+    },
+    {
+      "title": "SulphurAI/Sulphur-3",
+      "model": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "summary": "Updated",
+      "downloads": 12,
+      "likes": 1340
+    },
+    {
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "model": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "summary": "Text Generation",
+      "downloads": 6,
+      "likes": 458
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "model": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "summary": "Image-to-Video",
+      "downloads": 6,
+      "likes": 13800
+    },
+    {
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "model": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 9,
+      "likes": 1700
+    },
+    {
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "model": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "summary": "Image-Text-to-Text",
+      "downloads": 1,
+      "likes": 327
+    },
+    {
+      "title": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "summary": "Text-to-Image",
+      "downloads": 2,
+      "likes": 455
+    },
+    {
+      "title": "inclusionAI/Ming-Image-0.2-Design",
+      "model": "inclusionAI/Ming-Image-0.2-Design",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "summary": "Text-to-Image",
+      "downloads": 1,
+      "likes": 306
+    },
+    {
+      "title": "google/cellgemma-e4b",
+      "model": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "summary": "Text Generation",
+      "downloads": 1,
+      "likes": 313
+    },
+    {
+      "title": "mistralai/Mistral-Multimodal-Embed-1B",
+      "model": "mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "summary": "Feature Extraction",
+      "downloads": 1,
+      "likes": 285
+    },
+    {
+      "title": "Qwen/Qwen3.8-27B",
+      "model": "Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "summary": "Image-Text-to-Text",
+      "downloads": 26,
+      "likes": 20800
+    },
+    {
+      "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+      "model": "poseljacob/Inkling-2-Mini-tweet-v5",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "summary": "Updated",
+      "downloads": 2,
+      "likes": 273
+    },
+    {
+      "title": "sand-ai/MAGI-2-preview",
+      "model": "sand-ai/MAGI-2-preview",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "summary": "Image-Text-to-Video",
+      "downloads": 5,
+      "likes": 426
+    },
+    {
+      "title": "facebook/sam-3d-body-dinov3",
+      "model": "facebook/sam-3d-body-dinov3",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "summary": "Updated",
+      "downloads": 2025,
+      "likes": 2200
+    },
+    {
+      "title": "llamaindex/OCRia-nano-1",
+      "model": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "summary": "Image-to-Text",
+      "downloads": 1,
+      "likes": 432
+    },
+    {
+      "title": "strata-engine/Inkling-2-Mini-Strata",
+      "model": "strata-engine/Inkling-2-Mini-Strata",
+      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+      "summary": "Image-Text-to-Text",
+      "downloads": 6,
+      "likes": 333
+    },
+    {
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "model": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "summary": "Image-Text-to-Text",
+      "downloads": 4,
+      "likes": 1060
+    },
+    {
+      "title": "facebook/sam3",
+      "model": "facebook/sam3",
+      "url": "https://huggingface.co/facebook/sam3",
+      "summary": "Mask Generation",
+      "downloads": 2025,
+      "likes": 7600
+    },
+    {
+      "title": "black-forest-labs/flux-3-image-klein-comfy",
+      "model": "black-forest-labs/flux-3-image-klein-comfy",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "summary": "Image-to-Image",
+      "downloads": 13,
+      "likes": 3940
+    },
+    {
+      "title": "sliderforthewin/Looped-Qwen3.8-27B",
+      "model": "sliderforthewin/Looped-Qwen3.8-27B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "summary": "Updated",
+      "downloads": 1,
+      "likes": 180
+    },
+    {
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "summary": "Image-Text-to-Text",
+      "downloads": 23,
+      "likes": 5220
+    },
+    {
+      "title": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "model": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+      "summary": "Updated",
+      "downloads": 1,
+      "likes": 171
+    },
+    {
+      "title": "LumineResearch/Lumine2",
+      "model": "LumineResearch/Lumine2",
+      "url": "https://huggingface.co/LumineResearch/Lumine2",
+      "summary": "Image-Text-to-Text",
+      "downloads": 17,
+      "likes": 178
+    },
+    {
+      "title": "harness-hub/Inkling-2-Mini-pi-adapted",
+      "model": "harness-hub/Inkling-2-Mini-pi-adapted",
+      "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+      "summary": "Image-Text-to-Text",
+      "downloads": 1,
+      "likes": 164
+    },
+    {
+      "title": "caveman-so/caveling-2-mini",
+      "model": "caveman-so/caveling-2-mini",
+      "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+      "summary": "Image-Text-to-Text",
+      "downloads": 2,
+      "likes": 155
+    },
+    {
+      "title": "inworld/voice-isolator",
+      "model": "inworld/voice-isolator",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "summary": "Audio-to-Audio",
+      "downloads": 19,
+      "likes": 862
+    }
+  ]
+}

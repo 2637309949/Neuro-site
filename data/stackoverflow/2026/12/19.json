@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T14:58:08.854320+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "How to use the version of 2.37 when I do something?",
+      "url": "https://stackoverflow.com/questions/80023865/how-to-use-the-version-of-2-37-when-i-do-something",
+      "summary": "",
+      "tags": [
+        "ubuntu",
+        "ubuntu-22.04"
+      ],
+      "author": "liang.good",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Simple property binding",
+      "url": "https://stackoverflow.com/questions/80023864/simple-property-binding",
+      "summary": "",
+      "tags": [
+        "angular",
+        "data-binding"
+      ],
+      "author": "Paweł Nowakowski",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "I have some problems with numpy.concatenate : TypeError: only integer scalar arrays can be converted to a scalar index",
+      "url": "https://stackoverflow.com/questions/80023845/i-have-some-problems-with-numpy-concatenate-typeerror-only-integer-scalar-arr",
+      "summary": "",
+      "tags": [
+        "python",
+        "arrays",
+        "numpy"
+      ],
+      "author": "Omar Osman Mahamoud",
+      "comments": 2,
+      "score": 0
+    },
+    {
+      "title": "How to transition from networking basics to hands-on cybersecurity as a 2nd-year CS student?",
+      "url": "https://stackoverflow.com/questions/80023838/how-to-transition-from-networking-basics-to-hands-on-cybersecurity-as-a-2nd-year",
+      "summary": "",
+      "tags": [
+        "security",
+        "network-programming"
+      ],
+      "author": "Jeevan Chandrashekhar",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Every time I try to run the code there is one problem not making the code work",
+      "url": "https://stackoverflow.com/questions/80023836/every-time-i-try-to-run-the-code-there-is-one-problem-not-making-the-code-work",
+      "summary": "",
+      "tags": [
+        "android",
+        "ios",
+        "flutter"
+      ],
+      "author": "Momro",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "Odin sized variable types",
+      "url": "https://stackoverflow.com/questions/80023802/odin-sized-variable-types",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "odin"
+      ],
+      "author": "Tom Legrady",
+      "comments": 1,
+      "score": -4
+    },
+    {
+      "title": "Why does Wispr Flow transcribe speech but fail to paste into Antigravity CLI in the VS Code terminal on Windows?",
+      "url": "https://stackoverflow.com/questions/80023767/why-does-wispr-flow-transcribe-speech-but-fail-to-paste-into-antigravity-cli-in",
+      "summary": "",
+      "tags": [
+        "windows",
+        "vs-code",
+        "keyboard-shortcuts"
+      ],
+      "author": "cooow",
+      "comments": 1,
+      "score": -5
+    },
+    {
+      "title": "SSIS package error when moving a file C# &quot;the directory is not empty.&quot;",
+      "url": "https://stackoverflow.com/questions/80023754/ssis-package-error-when-moving-a-file-c-the-directory-is-not-empty",
+      "summary": "",
+      "tags": [
+        "c#",
+        "ssis"
+      ],
+      "author": "Asp net core developer",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Strange error message with function returning a module type in OCAML",
+      "url": "https://stackoverflow.com/questions/80023777/strange-error-message-with-function-returning-a-module-type-in-ocaml",
+      "summary": "",
+      "tags": [
+        "ocaml"
+      ],
+      "author": "Hugues Cass&#233;",
+      "comments": 1,
+      "score": 3
+    },
+    {
+      "title": "Zustand vs Redux Toolkit for a Large-Scale Enterprise React Native Application: Which Is Better for Long-Term Scalability?",
+      "url": "https://stackoverflow.com/questions/80023800/zustand-vs-redux-toolkit-for-a-large-scale-enterprise-react-native-application",
+      "summary": "",
+      "tags": [
+        "redux-toolkit",
+        "zustand"
+      ],
+      "author": "Nithyanandan Sathiyanathan",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "Expo vs React Native CLI for a Large-Scale Enterprise Retail Application: Is Migration Worth It?",
+      "url": "https://stackoverflow.com/questions/80023798/expo-vs-react-native-cli-for-a-large-scale-enterprise-retail-application-is-mig",
+      "summary": "",
+      "tags": [
+        "reactjs",
+        "react-native",
+        "expo"
+      ],
+      "author": "Nithyanandan Sathiyanathan",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Composite IN query using sql() no longer works",
+      "url": "https://stackoverflow.com/questions/80023760/composite-in-query-using-sql-no-longer-works",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "node.js",
+        "postgresql",
+        "postgres.js"
+      ],
+      "author": "erkanunluturk",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Statements where the subject has no prefix ignored when reading JSON-LD",
+      "url": "https://stackoverflow.com/questions/80023753/statements-where-the-subject-has-no-prefix-ignored-when-reading-json-ld",
+      "summary": "",
+      "tags": [
+        "jena",
+        "json-ld"
+      ],
+      "author": "Daan de Jong",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "How to apply Shiny app theming to ggiraph graphics with Thematic",
+      "url": "https://stackoverflow.com/questions/80023720/how-to-apply-shiny-app-theming-to-ggiraph-graphics-with-thematic",
+      "summary": "",
+      "tags": [
+        "r",
+        "ggplot2",
+        "shiny"
+      ],
+      "author": "osc07",
+      "comments": 0,
+      "score": -1
+    },
+    {
+      "title": "Word interop paste command failing in .NET 10",
+      "url": "https://stackoverflow.com/questions/80023652/word-interop-paste-command-failing-in-net-10",
+      "summary": "",
+      "tags": [
+        "c#",
+        "exception",
+        "office-interop",
+        ".net-10.0",
+        "word-interop"
+      ],
+      "author": "PeterE",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "When can there be multiple GdkDisplays?",
+      "url": "https://stackoverflow.com/questions/80023786/when-can-there-be-multiple-gdkdisplays",
+      "summary": "",
+      "tags": [
+        "gdk"
+      ],
+      "author": "cweiske",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "OwnMates aka OM, which technology using for real time translation?",
+      "url": "https://stackoverflow.com/questions/80023782/ownmates-aka-om-which-technology-using-for-real-time-translation",
+      "summary": "",
+      "tags": [
+        "tooling-recommendation",
+        "artificial-intelligence"
+      ],
+      "author": "AryanaSource",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "How to automatically adjust R Shiny sliderInput range by date column and variable selected",
+      "url": "https://stackoverflow.com/questions/80023743/how-to-automatically-adjust-r-shiny-sliderinput-range-by-date-column-and-variabl",
+      "summary": "",
+      "tags": [
+        "r",
+        "shiny",
+        "slider"
+      ],
+      "author": "user8229029",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "MERGE fails with error 8672 when migrating Oracle data synchronization logic",
+      "url": "https://stackoverflow.com/questions/80023661/merge-fails-with-error-8672-when-migrating-oracle-data-synchronization-logic",
+      "summary": "",
+      "tags": [
+        "sql",
+        "sql-server"
+      ],
+      "author": "David Chen",
+      "comments": 2,
+      "score": 3
+    },
+    {
+      "title": "Adding content directly to log file error",
+      "url": "https://stackoverflow.com/questions/80023640/adding-content-directly-to-log-file-error",
+      "summary": "",
+      "tags": [
+        "powershell",
+        "error-handling",
+        "logfile"
+      ],
+      "author": "A Dog On A Plane",
+      "comments": 2,
+      "score": 3
+    },
+    {
+      "title": "OCR is not returning the correct value",
+      "url": "https://stackoverflow.com/questions/80023623/ocr-is-not-returning-the-correct-value",
+      "summary": "",
+      "tags": [
+        "python",
+        "ocr",
+        "python-tesseract"
+      ],
+      "author": "Fernando",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "Repeated pump queries keep paying a schema-fetch cost on a template-backed device",
+      "url": "https://stackoverflow.com/questions/80023687/repeated-pump-queries-keep-paying-a-schema-fetch-cost-on-a-template-backed-devic",
+      "summary": "",
+      "tags": [
+        "performance",
+        "apache-iotdb",
+        "treemodel"
+      ],
+      "author": "Alex Chen",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "MS Access database to web conversion",
+      "url": "https://stackoverflow.com/questions/80023762/ms-access-database-to-web-conversion",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "ms-access",
+        "claude-code"
+      ],
+      "author": "TimAff",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "How do you keep Linux /home, /tmp, and shared NAS from filling up?",
+      "url": "https://stackoverflow.com/questions/80023756/how-do-you-keep-linux-home-tmp-and-shared-nas-from-filling-up",
+      "summary": "",
+      "tags": [
+        "linux",
+        "automation",
+        "filesystems",
+        "nas"
+      ],
+      "author": "user3369545",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "Spring Web RestControllerAdvice/ExceptionHandler finer-grained handler specifications",
+      "url": "https://stackoverflow.com/questions/80023705/spring-web-restcontrolleradvice-exceptionhandler-finer-grained-handler-specifica",
+      "summary": "",
+      "tags": [
+        "java",
+        "spring-mvc"
+      ],
+      "author": "Toto",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "Apple Universal Links SWCERR00303 TLS error on Delphi WebBroker (Indy TIdServerIOHandlerSSLOpenSSL)",
+      "url": "https://stackoverflow.com/questions/80023728/apple-universal-links-swcerr00303-tls-error-on-delphi-webbroker-indy-tidserveri",
+      "summary": "",
+      "tags": [
+        "iphone",
+        "delphi",
+        "indy",
+        "indy10",
+        "webbroker"
+      ],
+      "author": "Codder71",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "How do you decide where to start when building a software project from scratch?",
+      "url": "https://stackoverflow.com/questions/80023755/how-do-you-decide-where-to-start-when-building-a-software-project-from-scratch",
+      "summary": "",
+      "tags": [
+        "software-design",
+        "project-management"
+      ],
+      "author": "Muhammad Sarfaraz",
+      "comments": 0,
+      "score": -10
+    },
+    {
+      "title": "Gmail ignores my whole &lt;style&gt; block when it contains @font-face with unicode-range",
+      "url": "https://stackoverflow.com/questions/80023725/gmail-ignores-my-whole-style-block-when-it-contains-font-face-with-unicode-ra",
+      "summary": "",
+      "tags": [
+        "css",
+        "gmail",
+        "html-email",
+        "font-face"
+      ],
+      "author": "maraswrona",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Unity mechanic where if the wall is touching a player and pressing G the player goes up",
+      "url": "https://stackoverflow.com/questions/80023634/unity-mechanic-where-if-the-wall-is-touching-a-player-and-pressing-g-the-player",
+      "summary": "",
+      "tags": [
+        "c#",
+        "unity-game-engine"
+      ],
+      "author": "HTMLcoder",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "How can I monitor the execution duration of SKILL code and the tools it invokes?",
+      "url": "https://stackoverflow.com/questions/80023711/how-can-i-monitor-the-execution-duration-of-skill-code-and-the-tools-it-invokes",
+      "summary": "",
+      "tags": [
+        "langchain",
+        "langgraph"
+      ],
+      "author": "Wei",
+      "comments": 0,
+      "score": -6
+    }
+  ]
+}

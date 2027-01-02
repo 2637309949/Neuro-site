@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:48:43.865677+00:00",
+  "source": "github",
+  "count": 11,
+  "columns": [
+    {
+      "name": "项目名",
+      "key": "repo",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "描述",
+      "key": "summary",
+      "type": "text"
+    },
+    {
+      "name": "语言",
+      "key": "language",
+      "type": "text",
+      "placement": "title"
+    },
+    {
+      "name": "总星数",
+      "key": "stars",
+      "type": "metric",
+      "icon": "Star"
+    },
+    {
+      "name": "今日星数",
+      "key": "today_stars",
+      "type": "metric",
+      "icon": "TrendingUp"
+    }
+  ],
+  "items": [
+    {
+      "title": "openai/plugins",
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "summary": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 10920,
+      "today_stars": 1238
+    },
+    {
+      "title": "mattpocock/skills",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 350493,
+      "today_stars": 1341
+    },
+    {
+      "title": "shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars": 72132,
+      "today_stars": 1270
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 5773,
+      "today_stars": 242
+    },
+    {
+      "title": "danieldaeschle/rusty-teams",
+      "repo": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "summary": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 2948,
+      "today_stars": 669
+    },
+    {
+      "title": "gofiber/fiber",
+      "repo": "gofiber/fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "summary": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars": 40882,
+      "today_stars": 388
+    },
+    {
+      "title": "commaai/openpilot",
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65087,
+      "today_stars": 264
+    },
+    {
+      "title": "aquasecurity/trivy",
+      "repo": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars": 40715,
+      "today_stars": 366
+    },
+    {
+      "title": "Zaneris/passenger",
+      "repo": "Zaneris/passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars": 2083,
+      "today_stars": 388
+    },
+    {
+      "title": "BitterSecurity/Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "summary": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 18773,
+      "today_stars": 1432
+    },
+    {
+      "title": "obra/superpowers",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339576,
+      "today_stars": 576
+    }
+  ]
+}

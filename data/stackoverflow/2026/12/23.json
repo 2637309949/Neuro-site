@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:11:12.228298+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "New to VSCode How do i fix this?",
+      "url": "https://stackoverflow.com/questions/80024339/new-to-vscode-how-do-i-fix-this",
+      "summary": "",
+      "tags": [
+        "vs-code"
+      ],
+      "author": "Mark Exist",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "Why does my linked to page&#39;s content load under the App.jsx content on the same page instead of loading on its own page in my multipage React App?",
+      "url": "https://stackoverflow.com/questions/80024336/why-does-my-linked-to-pages-content-load-under-the-app-jsx-content-on-the-same",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "react-router",
+        "multi-page-application"
+      ],
+      "author": "Aleks Uher",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Aligning a UIView to the left of the opened iPhone Duo status bar indicator",
+      "url": "https://stackoverflow.com/questions/80024331/aligning-a-uiview-to-the-left-of-the-opened-iphone-duo-status-bar-indicator",
+      "summary": "",
+      "tags": [
+        "xcode",
+        "autolayout",
+        "constraints",
+        "iphone-duo",
+        "duo"
+      ],
+      "author": "Joe",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "How can I prevent Firebase Analytics collection on every iOS launch until UMP consent is refreshed?",
+      "url": "https://stackoverflow.com/questions/80024335/how-can-i-prevent-firebase-analytics-collection-on-every-ios-launch-until-ump-co",
+      "summary": "",
+      "tags": [
+        "tooling-recommendation",
+        "ios",
+        "firebase",
+        "firebase-analytics"
+      ],
+      "author": "dotnull",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Gemini AI heuristic and API key Proof Of Work Blockchain %AIA% token GUI",
+      "url": "https://stackoverflow.com/questions/80024332/gemini-ai-heuristic-and-api-key-proof-of-work-blockchain-aia-token-gui",
+      "summary": "",
+      "tags": [
+        "advice"
+      ],
+      "author": "Eric Nakamoto",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "How to change the wallpaper of desktop N for multi-desktop user",
+      "url": "https://stackoverflow.com/questions/80024328/how-to-change-the-wallpaper-of-desktop-n-for-multi-desktop-user",
+      "summary": "",
+      "tags": [
+        "macos",
+        "wallpaper",
+        "osascript"
+      ],
+      "author": "Tom",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "MongoDB nested array update overwrites fields in other array elements",
+      "url": "https://stackoverflow.com/questions/80024314/mongodb-nested-array-update-overwrites-fields-in-other-array-elements",
+      "summary": "",
+      "tags": [
+        "mongodb"
+      ],
+      "author": "Dare",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Terminology: &quot;format&quot; vs &quot;style&quot; in regard to terminal text appearance and ANSI codes that modify it",
+      "url": "https://stackoverflow.com/questions/80024321/terminology-format-vs-style-in-regard-to-terminal-text-appearance-and-ansi",
+      "summary": "",
+      "tags": [
+        "advice",
+        "terminal",
+        "format",
+        "styles"
+      ],
+      "author": "TwilCynder",
+      "comments": 0,
+      "score": -4
+    },
+    {
+      "title": "Tesseract.js 7: how to improve accuracy on phone photos of business cards with Indian scripts (offline PWA)?",
+      "url": "https://stackoverflow.com/questions/80024320/tesseract-js-7-how-to-improve-accuracy-on-phone-photos-of-business-cards-with-i",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "ocr",
+        "tesseract",
+        "tesseract.js"
+      ],
+      "author": "Vishnupriya R",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "How to enable the Apple Native CCID Driver?",
+      "url": "https://stackoverflow.com/questions/80024319/how-to-enable-the-apple-native-ccid-driver",
+      "summary": "",
+      "tags": [
+        "macos"
+      ],
+      "author": "Lucas Ng",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Can MySQL reduce row lock contention on hot-row updates the way PolarDB&#39;s &quot;hot row optimization&quot; does?",
+      "url": "https://stackoverflow.com/questions/80024312/can-mysql-reduce-row-lock-contention-on-hot-row-updates-the-way-polardbs-hot-r",
+      "summary": "",
+      "tags": [
+        "polardb"
+      ],
+      "author": "shuai li",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Can Flink CDC continue consuming data based on the binlog filename and position after a primary node failover in PolarDB MySQL 8.0?",
+      "url": "https://stackoverflow.com/questions/80024317/can-flink-cdc-continue-consuming-data-based-on-the-binlog-filename-and-position",
+      "summary": "",
+      "tags": [
+        "mysql",
+        "apache-flink",
+        "change-data-capture",
+        "polardb",
+        "binlog"
+      ],
+      "author": "Leviathan",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "On UI Component Handoff Between Figma and App Clients",
+      "url": "https://stackoverflow.com/questions/80024310/on-ui-component-handoff-between-figma-and-app-clients",
+      "summary": "",
+      "tags": [
+        "advice",
+        "android",
+        "ios",
+        "figma"
+      ],
+      "author": "Longxin Zheng",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "window.AudioContextg.gain.setValueAtTime",
+      "url": "https://stackoverflow.com/questions/80024307/window-audiocontextg-gain-setvalueattime",
+      "summary": "",
+      "tags": [
+        "tooling-recommendation",
+        "javascript"
+      ],
+      "author": "امیدرضا امیری",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "Postgres SQL query to unpack jsonb array into columns",
+      "url": "https://stackoverflow.com/questions/80024304/postgres-sql-query-to-unpack-jsonb-array-into-columns",
+      "summary": "",
+      "tags": [
+        "postgresql",
+        "jsonb",
+        "jsonb-array-elements"
+      ],
+      "author": "Brandon Myers",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Confusion about shared pointers and destructors",
+      "url": "https://stackoverflow.com/questions/80024258/confusion-about-shared-pointers-and-destructors",
+      "summary": "",
+      "tags": [
+        "c++",
+        "inheritance",
+        "overriding",
+        "destructor",
+        "smart-pointers"
+      ],
+      "author": "ktfunkel",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "Converting bytearray to integer",
+      "url": "https://stackoverflow.com/questions/80024290/converting-bytearray-to-integer",
+      "summary": "",
+      "tags": [
+        "python",
+        "bluetooth-lowenergy",
+        "esp32"
+      ],
+      "author": "Manos Stg",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How to determine time &amp; space complexity for 2 backtracking solutions for a combination sum",
+      "url": "https://stackoverflow.com/questions/80024298/how-to-determine-time-space-complexity-for-2-backtracking-solutions-for-a-comb",
+      "summary": "",
+      "tags": [
+        "python",
+        "recursion",
+        "time-complexity",
+        "backtracking",
+        "space-complexity"
+      ],
+      "author": "heretoinfinity",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "nRF5340 custom board: receives and answers scan requests, but advertising is never seen by any phone/PC",
+      "url": "https://stackoverflow.com/questions/80024301/nrf5340-custom-board-receives-and-answers-scan-requests-but-advertising-is-nev",
+      "summary": "",
+      "tags": [
+        "bluetooth-lowenergy"
+      ],
+      "author": "Reese Houseknecht",
+      "comments": 0,
+      "score": -5
+    },
+    {
+      "title": "Why does my script using angr only try to input empty strings?",
+      "url": "https://stackoverflow.com/questions/80024259/why-does-my-script-using-angr-only-try-to-input-empty-strings",
+      "summary": "",
+      "tags": [
+        "python",
+        "reverse-engineering",
+        "cracking",
+        "angr"
+      ],
+      "author": "&#198;ther",
+      "comments": 1,
+      "score": 5
+    },
+    {
+      "title": "Fast shutdown times out after upgrading PolarDB PostgreSQL 14 to PostgreSQL 16",
+      "url": "https://stackoverflow.com/questions/80024234/fast-shutdown-times-out-after-upgrading-polardb-postgresql-14-to-postgresql-16",
+      "summary": "",
+      "tags": [
+        "postgresql",
+        "polardb"
+      ],
+      "author": "rogers.ww",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "MTP console output",
+      "url": "https://stackoverflow.com/questions/80024232/mtp-console-output",
+      "summary": "",
+      "tags": [
+        "nunit",
+        "mtp"
+      ],
+      "author": "ciconq",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "Minecraft Session Token Grabber",
+      "url": "https://stackoverflow.com/questions/80024287/minecraft-session-token-grabber",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "minecraft"
+      ],
+      "author": "user33396196",
+      "comments": 0,
+      "score": -14
+    },
+    {
+      "title": "MSVC emits only the first `_mm_prefetch` of a short loop: permitted optimization or a compiler bug?",
+      "url": "https://stackoverflow.com/questions/80024281/msvc-emits-only-the-first-mm-prefetch-of-a-short-loop-permitted-optimization",
+      "summary": "",
+      "tags": [
+        "c++",
+        "visual-c++",
+        "compiler-optimization",
+        "intrinsics",
+        "prefetch"
+      ],
+      "author": "Fedor",
+      "comments": 0,
+      "score": 4
+    },
+    {
+      "title": "What is preventing my Azure webapp from working properly?",
+      "url": "https://stackoverflow.com/questions/80024283/what-is-preventing-my-azure-webapp-from-working-properly",
+      "summary": "",
+      "tags": [
+        "javascript",
+        "html",
+        "node.js",
+        "azure"
+      ],
+      "author": "pbhuter",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Best approach to prevent duplicate inserts in SQL Server during concurrent executions - direct INSERT vs stored procedure?",
+      "url": "https://stackoverflow.com/questions/80024185/best-approach-to-prevent-duplicate-inserts-in-sql-server-during-concurrent-execu",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "sql-server",
+        "concurrency",
+        "transactions",
+        "locking"
+      ],
+      "author": "AlbertAlex",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "Remove rows based on if they have 2 or more NA&#39;s across multiple timepoints",
+      "url": "https://stackoverflow.com/questions/80024241/remove-rows-based-on-if-they-have-2-or-more-nas-across-multiple-timepoints",
+      "summary": "",
+      "tags": [
+        "r"
+      ],
+      "author": "Chelsea Germaney",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "How to embed only some resources in a Quarto-rendered HTML document",
+      "url": "https://stackoverflow.com/questions/80024252/how-to-embed-only-some-resources-in-a-quarto-rendered-html-document",
+      "summary": "",
+      "tags": [
+        "quarto"
+      ],
+      "author": "d2718",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "lsnrctl command not found + ORA-12541 error, on Linux",
+      "url": "https://stackoverflow.com/questions/80024272/lsnrctl-command-not-found-ora-12541-error-on-linux",
+      "summary": "",
+      "tags": [
+        "database",
+        "oracle-sqldeveloper"
+      ],
+      "author": "VampSim",
+      "comments": 0,
+      "score": -8
+    },
+    {
+      "title": "Why does my folder in WSL not appear in VS Code on Windows?",
+      "url": "https://stackoverflow.com/questions/80024211/why-does-my-folder-in-wsl-not-appear-in-vs-code-on-windows",
+      "summary": "",
+      "tags": [
+        "vs-code",
+        "directory",
+        "windows-subsystem-for-linux",
+        "case-sensitive",
+        "hidden-files"
+      ],
+      "author": "Ysw",
+      "comments": 1,
+      "score": -2
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T08:00:48.374234+00:00",
+  "source": "stackoverflow",
+  "count": 30,
+  "columns": [
+    {
+      "name": "标题",
+      "key": "title",
+      "type": "link",
+      "hrefKey": "url"
+    },
+    {
+      "name": "标签",
+      "key": "tags",
+      "type": "taglist",
+      "placement": "title"
+    },
+    {
+      "name": "作者",
+      "key": "author",
+      "type": "text",
+      "hide": true
+    },
+    {
+      "name": "回答数",
+      "key": "comments",
+      "type": "metric",
+      "icon": "MessageSquare"
+    },
+    {
+      "name": "赞数",
+      "key": "score",
+      "type": "metric",
+      "icon": "TrendingUp"
+    },
+    {
+      "name": "摘要",
+      "key": "summary",
+      "type": "text",
+      "optional": true
+    }
+  ],
+  "items": [
+    {
+      "title": "Averaging sensor error only at timestamps shared by both series",
+      "url": "https://stackoverflow.com/questions/80024945/averaging-sensor-error-only-at-timestamps-shared-by-both-series",
+      "summary": "",
+      "tags": [
+        "time-series",
+        "apache-iotdb",
+        "treemodel"
+      ],
+      "author": "Sarah Turner",
+      "comments": 1,
+      "score": 0
+    },
+    {
+      "title": "Public table dead tuple alerts and autovacuum cleanup diagnosis",
+      "url": "https://stackoverflow.com/questions/80024933/public-table-dead-tuple-alerts-and-autovacuum-cleanup-diagnosis",
+      "summary": "",
+      "tags": [
+        "postgresql",
+        "autovacuum"
+      ],
+      "author": "David Chen",
+      "comments": 0,
+      "score": 3
+    },
+    {
+      "title": ".Does FileUtil.getParentDirectoryUri() require an absolute path?",
+      "url": "https://stackoverflow.com/questions/80024928/does-fileutil-getparentdirectoryuri-require-an-absolute-path",
+      "summary": "",
+      "tags": [
+        "java",
+        "itext7"
+      ],
+      "author": "Dimitris Bouras",
+      "comments": 1,
+      "score": -3
+    },
+    {
+      "title": "Temml.js rendering of tagged equations: unable to get tag aligned to right end of block",
+      "url": "https://stackoverflow.com/questions/80024921/temml-js-rendering-of-tagged-equations-unable-to-get-tag-aligned-to-right-end-o",
+      "summary": "",
+      "tags": [
+        "mathml"
+      ],
+      "author": "JFredrikson",
+      "comments": 0,
+      "score": 2
+    },
+    {
+      "title": "TypeError: list indices must be integers or slices, not SystemRandom",
+      "url": "https://stackoverflow.com/questions/80024925/typeerror-list-indices-must-be-integers-or-slices-not-systemrandom",
+      "summary": "",
+      "tags": [
+        "python",
+        "random"
+      ],
+      "author": "Cobayotizi",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "How do I make Chromium use the custom font I have on my website?",
+      "url": "https://stackoverflow.com/questions/80024914/how-do-i-make-chromium-use-the-custom-font-i-have-on-my-website",
+      "summary": "",
+      "tags": [
+        "html",
+        "css",
+        "webfonts"
+      ],
+      "author": "Noah Yorgey",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "How can I check whether an iText paragraph has a stroke color set?",
+      "url": "https://stackoverflow.com/questions/80024918/how-can-i-check-whether-an-itext-paragraph-has-a-stroke-color-set",
+      "summary": "",
+      "tags": [
+        "java",
+        "itext7"
+      ],
+      "author": "Dimitris Bouras",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Why Delphi 64bit evaluates wrongly a NIL Object?",
+      "url": "https://stackoverflow.com/questions/80024899/why-delphi-64bit-evaluates-wrongly-a-nil-object",
+      "summary": "",
+      "tags": [
+        "delphi",
+        "delphi-12-athens"
+      ],
+      "author": "delphirules",
+      "comments": 0,
+      "score": -2
+    },
+    {
+      "title": "Why does MilvusClient.search_iterator() fail with VECTOR_BINARY when using a BIN_IVF_FLAT index?",
+      "url": "https://stackoverflow.com/questions/80024915/why-does-milvusclient-search-iterator-fail-with-vector-binary-when-using-a-bin",
+      "summary": "",
+      "tags": [
+        "python",
+        "numpy",
+        "binary",
+        "iterator",
+        "milvus"
+      ],
+      "author": "Chloe Williams",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How to modify Python to recognise multi-line comment delimiters",
+      "url": "https://stackoverflow.com/questions/80024898/how-to-modify-python-to-recognise-multi-line-comment-delimiters",
+      "summary": "",
+      "tags": [
+        "python",
+        "abstract-syntax-tree",
+        "python-internals"
+      ],
+      "author": "NickC",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "Why does Milvus Lite raise ModuleNotFoundError for pkg_resources even though setuptools is installed?",
+      "url": "https://stackoverflow.com/questions/80024916/why-does-milvus-lite-raise-modulenotfounderror-for-pkg-resources-even-though-set",
+      "summary": "",
+      "tags": [
+        "python",
+        "database",
+        "pip",
+        "setuptools",
+        "milvus"
+      ],
+      "author": "Civic Fiction",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "Pivot sensor readings into one column per sensor",
+      "url": "https://stackoverflow.com/questions/80024908/pivot-sensor-readings-into-one-column-per-sensor",
+      "summary": "",
+      "tags": [
+        "panel",
+        "dolphindb"
+      ],
+      "author": "Stephanie",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "How do I detect a certain photon player clone and use a script in it for C# Unity?",
+      "url": "https://stackoverflow.com/questions/80024885/how-do-i-detect-a-certain-photon-player-clone-and-use-a-script-in-it-for-c-unit",
+      "summary": "",
+      "tags": [
+        "c#",
+        "unity-game-engine",
+        "photon",
+        "photon-pun"
+      ],
+      "author": "user33401912",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "Unexpected slowness of 16-bit memory operations comparing to 8-bit, 32-bit and 64-bit operations",
+      "url": "https://stackoverflow.com/questions/80024850/unexpected-slowness-of-16-bit-memory-operations-comparing-to-8-bit-32-bit-and-6",
+      "summary": "",
+      "tags": [
+        "c++",
+        "performance",
+        "assembly",
+        "x86",
+        "cpu-architecture"
+      ],
+      "author": "Alex Guteniev",
+      "comments": 1,
+      "score": 7
+    },
+    {
+      "title": "viscose underlining #include &lt;Arduino.h&gt; even though it compiles fine",
+      "url": "https://stackoverflow.com/questions/80024902/viscose-underlining-include-arduino-h-even-though-it-compiles-fine",
+      "summary": "",
+      "tags": [
+        "vs-code",
+        "platformio"
+      ],
+      "author": "Bl4zej",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "How can I do the 2 step verification?",
+      "url": "https://stackoverflow.com/questions/80024896/how-can-i-do-the-2-step-verification",
+      "summary": "",
+      "tags": [
+        "android"
+      ],
+      "author": "Xian Canoy",
+      "comments": 0,
+      "score": -7
+    },
+    {
+      "title": "When an Integer overflow happens in java, how is the number determined?",
+      "url": "https://stackoverflow.com/questions/80024897/when-an-integer-overflow-happens-in-java-how-is-the-number-determined",
+      "summary": "",
+      "tags": [
+        "java",
+        "integer",
+        "long-integer",
+        "integer-overflow"
+      ],
+      "author": "diamondskies",
+      "comments": 0,
+      "score": -3
+    },
+    {
+      "title": "Java classloader for all classes in a jar",
+      "url": "https://stackoverflow.com/questions/80024886/java-classloader-for-all-classes-in-a-jar",
+      "summary": "",
+      "tags": [
+        "java",
+        "jar",
+        "classloader"
+      ],
+      "author": "vikyhugo",
+      "comments": 0,
+      "score": 0
+    },
+    {
+      "title": "Is there a direct way to install specifically the Boost.Beast library? preferably without a C++ package manager",
+      "url": "https://stackoverflow.com/questions/80024878/is-there-a-direct-way-to-install-specifically-the-boost-beast-library-preferabl",
+      "summary": "",
+      "tags": [
+        "boost",
+        "package-managers",
+        "boost-beast"
+      ],
+      "author": "L1L2L3",
+      "comments": 1,
+      "score": 1
+    },
+    {
+      "title": "If we declare int **p = malloc(sizeof(int *) * i), what is p + j and what is p[k] + j?",
+      "url": "https://stackoverflow.com/questions/80024862/if-we-declare-int-p-mallocsizeofint-i-what-is-p-j-and-what-is-pk",
+      "summary": "",
+      "tags": [
+        "arrays",
+        "c",
+        "pointers",
+        "double-pointer"
+      ],
+      "author": "Game Development",
+      "comments": 1,
+      "score": -4
+    },
+    {
+      "title": "Error when trying to play video with tkvideoplayer",
+      "url": "https://stackoverflow.com/questions/80024845/error-when-trying-to-play-video-with-tkvideoplayer",
+      "summary": "",
+      "tags": [
+        "python",
+        "tkinter",
+        "pyav"
+      ],
+      "author": "John",
+      "comments": 1,
+      "score": 2
+    },
+    {
+      "title": "color rendering problem in desktop and phones",
+      "url": "https://stackoverflow.com/questions/80024883/color-rendering-problem-in-desktop-and-phones",
+      "summary": "",
+      "tags": [
+        "colors",
+        "rendering"
+      ],
+      "author": "Raven Codes",
+      "comments": 0,
+      "score": -6
+    },
+    {
+      "title": "Conventions for putting version code + number into apk file name",
+      "url": "https://stackoverflow.com/questions/80024821/conventions-for-putting-version-code-number-into-apk-file-name",
+      "summary": "",
+      "tags": [
+        "best-practices",
+        "android",
+        "apk",
+        "filenames"
+      ],
+      "author": "cweiske",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "When I try to get my player character to jump, it freezes in place and refuses to move",
+      "url": "https://stackoverflow.com/questions/80024864/when-i-try-to-get-my-player-character-to-jump-it-freezes-in-place-and-refuses-t",
+      "summary": "",
+      "tags": [
+        "c#",
+        "unity-game-engine"
+      ],
+      "author": "Маria",
+      "comments": 0,
+      "score": 1
+    },
+    {
+      "title": "strange bug where a varible chnages inconsitantly",
+      "url": "https://stackoverflow.com/questions/80024856/strange-bug-where-a-varible-chnages-inconsitantly",
+      "summary": "",
+      "tags": [
+        "python",
+        "variables",
+        "pygame"
+      ],
+      "author": "Cian Cassidy",
+      "comments": 0,
+      "score": -9
+    },
+    {
+      "title": "How to create an Sqlite3 C function to strip accents from characters",
+      "url": "https://stackoverflow.com/questions/80024780/how-to-create-an-sqlite3-c-function-to-strip-accents-from-characters",
+      "summary": "",
+      "tags": [
+        "c++",
+        "sqlite",
+        "qt",
+        "unicode"
+      ],
+      "author": "Allen Kempe",
+      "comments": 1,
+      "score": -2
+    },
+    {
+      "title": "Why does strncpy break inside a for-loop?",
+      "url": "https://stackoverflow.com/questions/80024615/why-does-strncpy-break-inside-a-for-loop",
+      "summary": "",
+      "tags": [
+        "c",
+        "printf",
+        "c-strings",
+        "variable-length-array",
+        "strncpy"
+      ],
+      "author": "Sophie L.",
+      "comments": 4,
+      "score": 12
+    },
+    {
+      "title": "Simple Python script to scan through a folder defined within a virtual mapped drive",
+      "url": "https://stackoverflow.com/questions/80024770/simple-python-script-to-scan-through-a-folder-defined-within-a-virtual-mapped-dr",
+      "summary": "",
+      "tags": [
+        "python",
+        "windows",
+        "virtual-directory"
+      ],
+      "author": "FDavidov",
+      "comments": 3,
+      "score": -3
+    },
+    {
+      "title": "How scope topic used in this function, especially why didn&#39;t we consider i ,n as global variables?",
+      "url": "https://stackoverflow.com/questions/80024773/how-scope-topic-used-in-this-function-especially-why-didnt-we-consider-i-n-as",
+      "summary": "",
+      "tags": [
+        "c++"
+      ],
+      "author": "Pateel",
+      "comments": 1,
+      "score": -4
+    },
+    {
+      "title": "How can I find the largest element in an array using C?",
+      "url": "https://stackoverflow.com/questions/80024660/how-can-i-find-the-largest-element-in-an-array-using-c",
+      "summary": "",
+      "tags": [
+        "arrays",
+        "c",
+        "for-loop",
+        "max"
+      ],
+      "author": "Rehmat Singh",
+      "comments": 4,
+      "score": 0
+    }
+  ]
+}
